@@ -1,0 +1,9 @@
+/vault/private/
+/AGENTS.md
+/CLAUDE.md
+/.claude/
+
+# Local build output and caches
+/dist/
+__pycache__/
+*.pyc
