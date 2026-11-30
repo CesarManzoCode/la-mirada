@@ -1,0 +1,135 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20261127"
+   },
+   "diario": [
+    {
+     "numero": "295",
+     "sumario_diario": {
+      "identificador": "BOE-S-2026-295",
+      "url_pdf": {
+       "szBytes": "455033",
+       "szKBytes": "444",
+       "texto": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-S-2026-295.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "1",
+       "nombre": "I. Disposiciones generales",
+       "departamento": [
+        {
+         "codigo": "9585",
+         "nombre": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+         "epigrafe": [
+          {
+           "nombre": "Organización",
+           "item": {
+            "identificador": "BOE-A-2026-24906",
+            "control": "2026/18580",
+            "titulo": "Real Decreto 1034/2026, de 25 de noviembre, por el que se regula la Comisión Asesora de Libertad Religiosa.",
+            "url_pdf": {
+             "szBytes": "260801",
+             "szKBytes": "255",
+             "pagina_inicial": "161397",
+             "pagina_final": "161407",
+             "texto": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24906.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24906",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24906"
+           }
+          }
+         ]
+        },
+        {
+         "codigo": "9590",
+         "nombre": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+         "epigrafe": [
+          {
+           "nombre": "Subvenciones",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-24922",
+             "control": "2026/18722",
+             "titulo": "Real Decreto 1053/2026, de 26 de noviembre, por el que se regula la concesión directa de una subvención a la Real Federación Española de Automovilismo para la organización del Rally Islas Canarias WRC 2026.",
+             "url_pdf": {
+              "szBytes": "255263",
+              "szKBytes": "249",
+              "pagina_inicial": "161723",
+              "pagina_final": "161731",
+              "texto": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24922.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24922",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24922"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "codigo": "9575",
+         "nombre": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
+         "epigrafe": [
+          {
+           "nombre": "Sistema gasista",
+           "item": {
+            "identificador": "BOE-A-2026-24930",
+            "control": "2026/18606",
+            "titulo": "Resolución de 17 de noviembre de 2026, de la Dirección General de Política Energética y Minas, por la que se publican los objetivos de llenado de los almacenamientos subterráneos de gas natural del año natural 2027, y por la que se modifica el Plan de Actuación Invernal para la operación del sistema gasista.",
+            "url_pdf": {
+             "szBytes": "215698",
+             "szKBytes": "211",
+             "pagina_inicial": "161964",
+             "pagina_final": "161968",
+             "texto": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24930.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24930",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24930"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "3",
+       "nombre": "III. Otras disposiciones",
+       "departamento": [
+        {
+         "codigo": "8090",
+         "nombre": "COMUNIDAD AUTÓNOMA DE GALICIA",
+         "epigrafe": [
+          {
+           "nombre": "Bienes de interés cultural",
+           "item": {
+            "identificador": "BOE-A-2026-25009",
+            "control": "2026/18346",
+            "titulo": "Decreto 129/2026, de 19 de octubre, por el que se declara bien de interés cultural el Convento del Bon Xesús de la Limia, situado en Trandeiras, municipio de Xinzo de Limia (Ourense).",
+            "url_pdf": {
+             "szBytes": "2010479",
+             "szKBytes": "1963",
+             "pagina_inicial": "162354",
+             "pagina_final": "162367",
+             "texto": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-25009.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25009",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25009"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

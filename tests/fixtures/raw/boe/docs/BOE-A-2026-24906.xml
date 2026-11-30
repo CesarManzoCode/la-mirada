@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<documento fecha_actualizacion="20261127122601">
+  <metadatos>
+    <identificador>BOE-A-2026-24906</identificador>
+    <origen_legislativo codigo="1">Estatal</origen_legislativo>
+    <departamento codigo="9585">Ministerio de la Presidencia, Justicia y Relaciones con las Cortes</departamento>
+    <rango codigo="1340">Real Decreto</rango>
+    <fecha_disposicion>20261125</fecha_disposicion>
+    <numero_oficial>1034/2026</numero_oficial>
+    <titulo>Real Decreto 1034/2026, de 25 de noviembre, por el que se regula la Comisión Asesora de Libertad Religiosa.</titulo>
+    <diario codigo="BOE">Boletín Oficial del Estado</diario>
+    <fecha_publicacion>20261127</fecha_publicacion>
+    <diario_numero>295</diario_numero>
+    <seccion>1</seccion>
+    <subseccion/>
+    <pagina_inicial>161397</pagina_inicial>
+    <pagina_final>161407</pagina_final>
+    <suplemento_pagina_inicial/>
+    <suplemento_pagina_final/>
+    <url_pdf>https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24906.pdf</url_pdf>
+    <url_epub>
+      <url_epub>https://www.boe.es/diario_boe/epub.php?id=BOE-A-2026-24906</url_epub>
+    </url_epub>
+    <url_pdf_catalan/>
+    <url_pdf_euskera/>
+    <url_pdf_gallego/>
+    <url_pdf_valenciano/>
+    <estatus_legislativo>L</estatus_legislativo>
+    <fecha_vigencia>20261128</fecha_vigencia>
+    <estatus_derogacion>N</estatus_derogacion>
+    <fecha_derogacion/>
+    <judicialmente_anulada>N</judicialmente_anulada>
+    <fecha_anulacion/>
+    <vigencia_agotada>N</vigencia_agotada>
+    <estado_consolidacion codigo="3">Finalizado</estado_consolidacion>
+    <letra_imagen>A</letra_imagen>
+    <suplemento_letra_imagen/>
+    <url_eli>https://www.boe.es/eli/es/rd/2026/11/25/1034</url_eli>
+  </metadatos>
+  <metadata-eli>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:eli="http://data.europa.eu/eli/ontology#">
+      <eli:LegalResource rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034">
+        <eli:jurisdiction rdf:resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+        <eli:type_document rdf:resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+        <eli:id_local rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BOE-A-2026-24906</eli:id_local>
+        <eli:date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-25</eli:date_document>
+        <eli:number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1034</eli:number>
+        <eli:is_about rdf:resource="https://www.boe.es/legislacion/eli/materias/1589"/>
+        <eli:is_about rdf:resource="https://www.boe.es/legislacion/eli/materias/4772"/>
+        <eli:is_about rdf:resource="https://www.boe.es/legislacion/eli/materias/5278"/>
+        <eli:has_member>
+          <eli:LegalResource rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof">
+            <eli:jurisdiction rdf:resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+            <eli:type_document rdf:resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+            <eli:id_local rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BOE-A-2026-24906</eli:id_local>
+            <eli:date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-25</eli:date_document>
+            <eli:number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1034</eli:number>
+            <eli:is_about rdf:resource="https://www.boe.es/legislacion/eli/materias/1589"/>
+            <eli:is_about rdf:resource="https://www.boe.es/legislacion/eli/materias/4772"/>
+            <eli:is_about rdf:resource="https://www.boe.es/legislacion/eli/materias/5278"/>
+            <eli:version rdf:resource="http://www.elidata.es/mdr/authority/version/dof"/>
+            <eli:is_member_of rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034"/>
+            <eli:consolidated_by rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034/con/20261127"/>
+            <eli:is_realized_by>
+              <eli:LegalExpression rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof/spa">
+                <eli:language rdf:resource="http://www.elidata.es/mdr/authority/language/spa"/>
+                <eli:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Real Decreto 1034/2026, de 25 de noviembre, por el que se regula la Comisión Asesora de Libertad Religiosa.</eli:title>
+                <eli:publisher_agent rdf:resource="https://www.boe.es"/>
+                <eli:date_publication rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-27</eli:date_publication>
+                <eli:realizes rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof"/>
+                <eli:is_embodied_by>
+                  <eli:Format rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof/spa/html">
+                    <eli:format rdf:resource="http://www.iana.org/assignments/media-types/text/html"/>
+                    <eli:embodies rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof/spa"/>
+                  </eli:Format>
+                </eli:is_embodied_by>
+                <eli:is_embodied_by>
+                  <eli:Format rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof/spa/pdf">
+                    <eli:format rdf:resource="http://www.iana.org/assignments/media-types/application/pdf"/>
+                    <eli:embodies rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof/spa"/>
+                  </eli:Format>
+                </eli:is_embodied_by>
+                <eli:is_embodied_by>
+                  <eli:Format rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof/spa/xml">
+                    <eli:format rdf:resource="http://www.iana.org/assignments/media-types/application/xml"/>
+                    <eli:embodies rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof/spa"/>
+                  </eli:Format>
+                </eli:is_embodied_by>
+                <eli:is_embodied_by>
+                  <eli:Format rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof/spa/epub">
+                    <eli:format rdf:resource="http://www.iana.org/assignments/media-types/application/epub+zip"/>
+                    <eli:embodies rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof/spa"/>
+                  </eli:Format>
+                </eli:is_embodied_by>
+              </eli:LegalExpression>
+            </eli:is_realized_by>
+          </eli:LegalResource>
+        </eli:has_member>
+        <eli:has_member>
+          <eli:LegalResource rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034/con/20261127">
+            <eli:jurisdiction rdf:resource="http://www.elidata.es/mdr/authority/jurisdiction/1/es"/>
+            <eli:type_document rdf:resource="http://www.elidata.es/mdr/authority/resource-type/1/rd"/>
+            <eli:id_local rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BOE-A-2026-24906</eli:id_local>
+            <eli:date_document rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-25</eli:date_document>
+            <eli:number rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1034</eli:number>
+            <eli:is_about rdf:resource="https://www.boe.es/legislacion/eli/materias/1589"/>
+            <eli:is_about rdf:resource="https://www.boe.es/legislacion/eli/materias/4772"/>
+            <eli:is_about rdf:resource="https://www.boe.es/legislacion/eli/materias/5278"/>
+            <eli:version rdf:resource="http://www.elidata.es/mdr/authority/version/con"/>
+            <eli:version_date rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-11-27</eli:version_date>
+            <eli:is_member_of rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034"/>
+            <eli:consolidates rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034/dof"/>
+            <eli:is_realized_by>
+              <eli:LegalExpression rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034/con/20261127/spa">
+                <eli:language rdf:resource="http://www.elidata.es/mdr/authority/language/spa"/>
+                <eli:title rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Real Decreto 1034/2026, de 25 de noviembre, por el que se regula la Comisión Asesora de Libertad Religiosa.</eli:title>
+                <eli:publisher_agent rdf:resource="https://www.boe.es"/>
+                <eli:realizes rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034/con/20261127"/>
+                <eli:is_embodied_by>
+                  <eli:Format rdf:about="https://www.boe.es/eli/es/rd/2026/11/25/1034/con/20261127/spa/html">
+                    <eli:format rdf:resource="http://www.iana.org/assignments/media-types/text/html"/>
+                    <eli:embodies rdf:resource="https://www.boe.es/eli/es/rd/2026/11/25/1034/con/20261127/spa"/>
+                  </eli:Format>
+                </eli:is_embodied_by>
+              </eli:LegalExpression>
+            </eli:is_realized_by>
+          </eli:LegalResource>
+        </eli:has_member>
+      </eli:LegalResource>
+    </rdf:RDF>
+  </metadata-eli>
+  <analisis>
+    <materias>
+      <materia codigo="1589" orden="1">Consejos consultivos</materia>
+      <materia codigo="4772" orden="1">Libertad religiosa</materia>
+      <materia codigo="5278" orden="1">Organización de la Administración del Estado</materia>
+    </materias>
+    <notas/>
+    <referencias>
+      <anteriores>
+        <anterior referencia="BOE-A-2013-13069" orden="1010">
+          <palabra codigo="210">DEROGA</palabra>
+          <texto>el Real Decreto 932/2013, de 29 de noviembre</texto>
+        </anterior>
+        <anterior referencia="BOE-A-1980-15955" orden="3060">
+          <palabra codigo="440">DE CONFORMIDAD con</palabra>
+          <texto>el art. 8 de la Ley Orgánica 7/1980, de 5 de julio</texto>
+        </anterior>
+      </anteriores>
+      <posteriores/>
+    </referencias>
+    <alertas>
+      <alerta codigo="104" orden="1">Asuntos sociales</alerta>
+      <alerta codigo="121" orden="1">Organización de la Administración</alerta>
+    </alertas>
+  </analisis>
+  <texto>
+    <p class="parrafo">La Ley Orgánica 7/1980, de 5 de julio, de Libertad Religiosa, dispone en su artículo 8 la creación, en el seno del Ministerio de Justicia, de la Comisión Asesora de Libertad Religiosa, autorizando al Gobierno, en su disposición final, a dictar las disposiciones reglamentarias que sean necesarias para su desarrollo. En cumplimiento de lo anterior, se publicó el Real Decreto 1890/1981, de 19 de junio, por el que se constituye la Comisión Asesora de Libertad Religiosa y la Orden del Ministerio de Justicia de 31 de octubre de 1983, sobre organización y competencias de la Comisión Asesora de Libertad Religiosa. Con posterioridad, fueron modificadas por el Real Decreto 1159/2001, de 26 de octubre, por el que se regula la Comisión Asesora de Libertad Religiosa, y la Orden JUS/1375/2002, de 31 de mayo, sobre organización y competencias de la Comisión Asesora de Libertad Religiosa. Finalmente, en 2013 se aprobó el Real Decreto 932/2013, de 29 de noviembre, por el que se regula la Comisión Asesora de Libertad Religiosa.</p>
+    <p class="parrafo">El Real Decreto 2/2020, de 12 de enero, por el que se reestructuran los departamentos ministeriales, atribuyó al Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática la competencia sobre las políticas en materia de libertad religiosa, que residía hasta entonces en el Ministerio de Justicia, correspondiendo a la Subsecretaria de dicho Ministerio el ejercicio de tales funciones a través de la Subdirección General de Libertad Religiosa. Estos cambios afectaron sustancialmente a la composición de la Comisión, lo que hizo necesario modificar su normativa reguladora a través del Real Decreto 371/2021, de 25 de mayo, por el que se modifica el Real Decreto 932/2013, de 29 de noviembre, por el que se regula la Comisión Asesora de Libertad Religiosa, para adaptarla a la nueva adscripción administrativa del órgano consultivo.</p>
+    <p class="parrafo">Posteriormente, el Real Decreto 829/2023, de 20 de noviembre, por el que se reestructuran los departamentos ministeriales, dispuso la creación del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, al que corresponde, de acuerdo con su artículo 3.2, la «propuesta y ejecución de la política del Gobierno para el desarrollo del ordenamiento jurídico, sin perjuicio de las competencias de otros departamentos, y para el ejercicio del derecho a la libertad religiosa».</p>
+    <p class="parrafo">Por su parte, el Real Decreto 204/2024, de 27 de febrero, por el que se desarrolla la estructura orgánica básica del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, recuperó el rango de Dirección General para la unidad encargada del desarrollo de las funciones en materia de libertad religiosa.</p>
+    <p class="parrafo">Esta nueva estructura administrativa, en razón de las funciones que tiene atribuidas, demanda la incorporación de la Dirección General de Libertad Religiosa como miembro de la Comisión, de la que no formaba parte anteriormente. A esta necesidad funcional se han añadido otras más, como son, la incorporación de una nueva confesión declarada de notorio arraigo que hace necesario reajustar los representantes de las confesiones religiosas, así como algunas modificaciones legales recientes. Todo ello requiere ajustar, clarificar y perfeccionar ciertos aspectos de su regulación, incorporando a su vez la experiencia adquirida en los últimos años.</p>
+    <p class="parrafo">El presente real decreto se compone de veinte artículos que se estructuran en tres capítulos, una disposición transitoria única, una disposición derogatoria única y tres disposiciones finales, manteniendo con ello la extensión y estructura de la norma anterior.</p>
+    <p class="parrafo">El capítulo primero contiene las disposiciones generales, en las que se han introducido dos modificaciones significativas: la adscripción genérica del órgano al ministerio que tenga atribuida la competencia en materia de libertad religiosa, a fin de evitar que eventuales cambios de adscripción obligue a nuevas modificaciones del real decreto; y el ajuste de las funciones de la Comisión, para dar coherencia a las mismas en función de la naturaleza consultiva del órgano y el distinto carácter que se atribuye a sus informes.</p>
+    <p class="parrafo">El capítulo segundo contiene algunas de las modificaciones más sustantivas de la nueva regulación que afectan a la composición del órgano. Así, se asegura la participación en la Comisión, con carácter permanente, de la persona titular de la Dirección General de Libertad Religiosa. Además, se concreta un sistema de presidencia y sus correspondientes suplencias en el Pleno, la Comisión Permanente y los Grupos de Trabajo, que haga más flexible y eficiente el funcionamiento de la Comisión.</p>
+    <p class="parrafo">El artículo 8 de la Ley Orgánica 7/1980, de 5 de julio, dispone que la Comisión estará «compuesta de forma paritaria y con carácter estable por representantes de la Administración del Estado, de las Iglesias, Confesiones o Comunidades religiosas o Federaciones de las mismas, en las que, en todo caso, estarán las que tengan arraigo notorio en España, y por personas de reconocida competencia, cuyo asesoramiento se considere de interés en las materias relacionadas con la presente ley. En el seno de esta Comisión podrá existir una Comisión Permanente, que tendrá también composición paritaria». A los efectos de garantizar la paridad del órgano se mantiene el modelo vigente que sustenta dicha paridad sobre el porcentaje de voto que corresponde a cada tercio que la compone y no sobre su número de miembros, que es diferente en cada uno de ellos. De este modo, se facilita que las confesiones puedan tener un número mayor de representantes respecto de los otros dos tercios. Además, la norma dispone, por primera vez, de criterios objetivos para la asignación de los vocales entre las diferentes confesiones, como son su presencia social, implantación territorial o antigüedad en la declaración de notorio arraigo, entre otros.</p>
+    <p class="parrafo">Otra de las novedades que se incorpora es la regulación de causas de incompatibilidad para ser nombrado vocal de la Comisión como representante de las confesiones o como experto, situación que ya está prevista en nuestro ordenamiento jurídico respecto de los vocales representantes de la Administración General del Estado. Igualmente se clarifica el régimen de suplencias de los vocales que deberán ser nombrados de la misma forma y en el mismo acto que sus titulares. Por último, se añade la garantía de la representación equilibrada de mujeres y hombres conforme a lo dispuesto en la Ley Orgánica 2/2024, de 1 de agosto, de representación paritaria y presencia equilibrada de mujeres y hombres.</p>
+    <p class="parrafo">El capítulo tercero introduce un cambio en la distribución del voto, tanto del Pleno como de la Comisión Permanente, que se reparte de manera proporcional entre cada uno de los tercios, como venía ocurriendo hasta la fecha, aunque sin asignación de un número de votos a cada vocal. Dentro de cada tercio, su respectivo porcentaje de voto es distribuido proporcionalmente entre sus vocales. Con ello, se mantiene el carácter tripartito y paritario del órgano pese al diferente número de vocales de cada tercio.</p>
+    <p class="parrafo">Respecto de la Comisión Permanente se atribuye su Presidencia a la Vicepresidencia Segunda, que corresponde a la persona titular de la Dirección General de Libertad Religiosa, con objeto de facilitar su organización y funcionamiento.</p>
+    <p class="parrafo">Finalmente se ha modificado la regulación de los Grupos de Trabajo con el objetivo de mejorar la participación de las distintas administraciones territoriales en el desarrollo de un modelo de gestión de la libertad religiosa ajustado al marco constitucional.</p>
+    <p class="parrafo">La norma proyectada se adecúa a los principios de buena regulación conforme a los cuales deben actuar las Administraciones públicas en el ejercicio de la potestad reglamentaria, según establece el artículo 129.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. En particular, el real decreto atiende a la necesidad de adaptar la composición y funcionamiento de la Comisión Asesora de Libertad Religiosa a su nueva adscripción administrativa y a la diversidad religiosa actual, constituyendo el instrumento más adecuado para lograr tal fin. La norma proyectada también respeta el principio de proporcionalidad, al no afectar a los derechos y deberes de la ciudadanía, así como el principio de transparencia, ya que identifica claramente su propósito y la memoria, accesible a la ciudadanía, ofrece una explicación completa de su contenido y tramitación. Igualmente, se ajusta al principio de seguridad jurídica, pues resulta plenamente coherente con el resto del ordenamiento jurídico, garantizando un marco normativo estable, predecible y claro. Finalmente, la norma proyectada es también adecuada al principio de eficiencia ya que no impone nuevas cargas administrativas ni genera incremento en el gasto público.</p>
+    <p class="parrafo">En la elaboración de este real decreto se ha cumplido con el trámite de audiencia e información pública y se han tenido en cuenta las aportaciones del Pleno de la Comisión Asesora de Libertad Religiosa habiéndose recabado la opinión de las confesiones religiosas que tienen reconocido notorio arraigo en España, de los departamentos ministeriales representados en la Comisión, así como de los vocales de reconocida competencia en el ámbito de la libertad religiosa que forman parte de la misma.</p>
+    <p class="parrafo">En su virtud, a propuesta del Ministro de la Presidencia, Justicia y Relaciones con las Cortes, con la aprobación previa del Ministro para la Transformación Digital y de la Función Pública, de acuerdo con el Consejo de Estado, y previa deliberación del Consejo de Ministros en su reunión del día 24 de noviembre de 2026,</p>
+    <p class="centro_redonda">DISPONGO:</p>
+    <p class="capitulo_num">CAPÍTULO I</p>
+    <p class="capitulo_tit">Disposiciones generales</p>
+    <p class="articulo">Artículo 1. Objeto.</p>
+    <p class="parrafo">El presente real decreto tiene por objeto desarrollar el artículo 8 de la Ley Orgánica 7/1980, de 5 de julio, de Libertad Religiosa, en relación a las competencias, composición, organización y funcionamiento de la Comisión Asesora de Libertad Religiosa.</p>
+    <p class="articulo">Artículo 2. Naturaleza y fines de la Comisión.</p>
+    <p class="parrafo">1. La Comisión Asesora de Libertad Religiosa es el órgano consultivo del Gobierno en materia de libertad religiosa.</p>
+    <p class="parrafo">2. La Comisión podrá asimismo asesorar a las Administraciones públicas en relación con la aplicación tanto de la Ley Orgánica de Libertad Religiosa, como de los acuerdos celebrados por parte del Estado español con las confesiones religiosas, sin perjuicio de las competencias que la normativa vigente atribuya en la materia a otros órganos.</p>
+    <p class="parrafo">3. La Comisión es un órgano colegiado de los previstos en los artículos 15.2 y 21.3 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, adscrito orgánica y funcionalmente al Ministerio que tenga atribuida la competencia en materia de libertad religiosa.</p>
+    <p class="parrafo">4. En lo no previsto por el presente real decreto, la Comisión ajustará su funcionamiento a las normas generales de actuación de los órganos colegiados dispuestas en la sección 3.ª del capítulo II del título preliminar de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.</p>
+    <p class="parrafo">5. La Comisión tiene por objeto el estudio, seguimiento, informe y la realización de propuestas de todas aquellas materias relacionadas con el desarrollo, impulso y promoción efectiva del derecho de libertad religiosa.</p>
+    <p class="articulo">Artículo 3. Funciones de la Comisión.</p>
+    <p class="parrafo">Para el cumplimiento de los fines establecidos en el artículo anterior, la Comisión tendrá las funciones siguientes:</p>
+    <p class="parrafo_2">a) Conocer e informar preceptivamente los proyectos de acuerdos o convenios de cooperación a que se refiere el artículo 7 de la Ley Orgánica 7/1980, de 5 de julio.</p>
+    <p class="parrafo">b) Conocer e informar los proyectos de disposiciones de carácter general que afecten a la aplicación de la Ley Orgánica 7/1980, de 5 de julio.</p>
+    <p class="parrafo">c) Conocer e informar los proyectos de disposiciones de carácter general que afecten a la aplicación y desarrollo de los acuerdos celebrados entre el Estado español y las confesiones religiosas.</p>
+    <p class="parrafo">d) Conocer e informar los anteproyectos de ley y cualesquiera otras disposiciones generales de la Administración General del Estado que regulen materias concernientes al derecho de libertad religiosa, que le sean sometidas a su consulta, sin perjuicio de lo previsto en la letra i).</p>
+    <p class="parrafo">e) Emitir informe sobre la declaración de notorio arraigo de las iglesias, confesiones o federaciones de las mismas.</p>
+    <p class="parrafo">f) Emitir informe de las cuestiones relacionadas con la inscripción y cancelación de las entidades religiosas, que le sean sometidas a su consulta.</p>
+    <p class="parrafo">g) Emitir informes sobre las normas que incidan en el ejercicio del derecho de libertad religiosa que hayan sido dictadas por las comunidades autónomas, que el Gobierno, a través de la Presidencia de la Comisión, someta a su consulta.</p>
+    <p class="parrafo">h) Emitir informes sobre los asuntos concernientes a su ámbito de competencias que el Gobierno, a través de la Presidencia de la Comisión, someta a su consideración.</p>
+    <p class="parrafo">i) Estudiar y presentar propuestas al Gobierno de cuantas medidas considere oportunas en el ámbito de la libertad religiosa, sin perjuicio de las competencias que la normativa vigente atribuya en la materia a otros órganos.</p>
+    <p class="parrafo">j) Elaborar y elevar anualmente un informe al Gobierno sobre la situación del derecho de libertad religiosa en España.</p>
+    <p class="parrafo">k) Recabar información sobre actuaciones de las Administraciones públicas relacionadas con el desarrollo y ejercicio del derecho de libertad religiosa.</p>
+    <p class="parrafo">l) Cualquier otra función que, en el ámbito de sus competencias, se le atribuya por alguna disposición legal o reglamentaria.</p>
+    <p class="capitulo_num">CAPÍTULO II</p>
+    <p class="capitulo_tit">Composición</p>
+    <p class="articulo">Artículo 4. Composición.</p>
+    <p class="parrafo">La Comisión está constituida por la Presidencia, las Vicepresidencias y las vocalías.</p>
+    <p class="articulo">Artículo 5. Presidencia.</p>
+    <p class="parrafo">1. La Presidencia de la Comisión corresponde a la persona titular del Ministerio que tenga atribuida la competencia en materia de libertad religiosa.</p>
+    <p class="parrafo">2. Son funciones de la Presidencia:</p>
+    <p class="parrafo_2">a) Presidir y moderar las reuniones del Pleno y dirigir sus trabajos.</p>
+    <p class="parrafo">b) Representar a la Comisión ante los demás órganos y autoridades públicas y privadas.</p>
+    <p class="parrafo">c) Acordar la convocatoria de las sesiones ordinarias y extraordinarias del Pleno de la Comisión, fijando el orden del día correspondiente.</p>
+    <p class="parrafo">d) Dirimir con su voto los empates en las votaciones para adoptar acuerdos.</p>
+    <p class="parrafo">e) Recibir el Proyecto de memoria anual de actividades y someterlo a aprobación del Pleno.</p>
+    <p class="parrafo">f) Visar las actas del Pleno de la Comisión.</p>
+    <p class="parrafo">g) Convocar, en su caso, a las sesiones del Pleno, con voz, pero sin voto, a terceras personas que puedan aportar información relevante sobre algún asunto preciso.</p>
+    <p class="parrafo">h) Encomendar, cuando sea necesario, estudios técnicos a expertos en las materias relacionadas con las funciones y trabajos de la Comisión, aunque no pertenezcan a la misma.</p>
+    <p class="articulo">Artículo 6. Vicepresidencias.</p>
+    <p class="parrafo">1. La Vicepresidencia Primera de la Comisión corresponde a la persona titular de la Subsecretaría del Ministerio que tenga atribuida la competencia en materia de libertad religiosa.</p>
+    <p class="parrafo">2. La Vicepresidencia Segunda de la Comisión corresponde a la persona titular de la Dirección General de Libertad Religiosa.</p>
+    <p class="parrafo">3. Son funciones de la Vicepresidencia Primera:</p>
+    <p class="parrafo_2">a) Sustituir a la persona titular de la Presidencia en caso de vacancia, ausencia o enfermedad, ejerciendo las funciones asignadas a la misma.</p>
+    <p class="parrafo">b) Elaborar el Proyecto de Memoria anual de actividades.</p>
+    <p class="parrafo">c) Elaborar, al comienzo de cada ejercicio presupuestario, la previsión anual de gastos derivados del funcionamiento de la Comisión.</p>
+    <p class="parrafo_2">4. Son funciones de la Vicepresidencia Segunda:</p>
+    <p class="parrafo_2">a) Sustituir a la persona titular de la Vicepresidencia Primera en caso de vacancia, ausencia o enfermedad, ejerciendo las funciones asignadas a la misma.</p>
+    <p class="parrafo">b) Presidir y moderar las reuniones de la Comisión Permanente.</p>
+    <p class="parrafo">c) Acordar la convocatoria de la Comisión Permanente, fijando el orden del día correspondiente.</p>
+    <p class="parrafo">d) Dirimir con su voto los empates en las votaciones para adoptar acuerdos en el seno de la Comisión Permanente.</p>
+    <p class="parrafo">e) Visar las actas de los acuerdos de la Comisión Permanente.</p>
+    <p class="parrafo">f) Convocar, en su caso, a las sesiones de la Permanente con voz, pero sin voto, a terceras personas que puedan aportar información relevante sobre algún asunto preciso.</p>
+    <p class="parrafo_2">5. En caso de vacancia, ausencia o enfermedad de la persona titular de la Vicepresidencia Segunda, le sustituirá la persona titular de la Subdirección General de Coordinación y Promoción de la Libertad Religiosa.</p>
+    <p class="articulo">Artículo 7. Secretaría de la Comisión.</p>
+    <p class="parrafo">1. La Secretaría de la Comisión será ejercida por un funcionario o funcionaria de carrera adscrito a la Dirección General de Libertad Religiosa que pertenezca a cuerpos o escalas clasificados en el subgrupo A1.</p>
+    <p class="parrafo">Asistirá con voz, pero sin voto, a las reuniones del Pleno, de la Comisión Permanente y de los Grupos de Trabajo.</p>
+    <p class="parrafo">2. Son funciones de la Secretaría:</p>
+    <p class="parrafo_2">a) La organización de los servicios de información, asesoramiento técnico y administrativo de la Presidencia, el Pleno, la Comisión Permanente y sus Grupos de Trabajo.</p>
+    <p class="parrafo">b) Efectuar la convocatoria de las sesiones por orden de la Presidencia o la Vicepresidencia Segunda, así como las citaciones de los Vocales de la Comisión y de aquellas personas que, a juicio de la Presidencia o Vicepresidencia Segunda, puedan aportar información relevante sobre un asunto preciso.</p>
+    <p class="parrafo">c) Elaborar las actas de las sesiones del Pleno, la Comisión Permanente y de los Grupos de Trabajo.</p>
+    <p class="parrafo">De cada sesión se levantará acta detallada de los acuerdos adoptados, con expresión de las opiniones expuestas, del resultado de las votaciones, si las hubiera, y, en su caso, de los votos particulares que hubieran sido formulados.</p>
+    <p class="parrafo">d) Preparar los trabajos del Pleno, de la Comisión Permanente y de los Grupos de Trabajo.</p>
+    <p class="parrafo">e) Recibir los actos de comunicación de los Vocales con la Comisión, tales como notificaciones, peticiones de datos, rectificaciones o cualquier otra clase de escritos de los que deba tener conocimiento.</p>
+    <p class="parrafo">f) La tramitación y, en su caso, ejecución de aquellos acuerdos de la Comisión o decisiones de la Presidencia que se le encomienden expresamente.</p>
+    <p class="parrafo">g) La custodia y archivo de los trabajos desarrollados por la Comisión.</p>
+    <p class="parrafo">h) La expedición y autorización de certificados de las consultas, acuerdos y dictámenes adoptados relacionados con la Comisión.</p>
+    <p class="parrafo">i) Preparar, bajo la dirección de la Vicepresidencia Primera, la previsión anual de gastos de la Comisión.</p>
+    <p class="parrafo">j) Proponer el pago de los gastos que se deriven del funcionamiento de la Comisión.</p>
+    <p class="parrafo_2">3. En caso de vacancia, ausencia o enfermedad de la persona titular de la Secretaría de la Comisión asumirá sus funciones un funcionario o funcionaria de carrera adscrito a la Subdirección General de Coordinación y Promoción de la Libertad Religiosa que pertenezca a un cuerpo o escala clasificado en el subgrupo A1.</p>
+    <p class="articulo">Artículo 8. Vocales de la Comisión.</p>
+    <p class="parrafo">1. Son vocales de la Comisión:</p>
+    <p class="parrafo_2">a) Seis personas titulares de órganos con rango de Dirección General o asimilado, en representación de cada uno de los ministerios que tengan atribuidas las competencias en materia de asuntos exteriores, de hacienda, de interior, de educación, de sanidad y de seguridad social, nombradas por la persona titular del Ministerio que ostente la Presidencia de la Comisión, mediante orden ministerial, a propuesta de sus respectivos ministerios.</p>
+    <p class="parrafo">b) Trece representantes de las Iglesias, Confesiones y Comunidades religiosas o Federaciones de las mismas, entre las que, en todo caso, estarán las que tengan notorio arraigo en España, que serán nombradas por la persona titular del Ministerio que ostente la Presidencia de la Comisión oídas las propuestas, al menos, de estas últimas. Para la asignación de cada uno de los trece vocales a las distintas confesiones se atenderán, entre otros, a los criterios de su presencia social, implantación territorial o antigüedad en la declaración de notorio arraigo.</p>
+    <p class="parrafo">c) Seis personas de reconocida competencia en el campo de la libertad religiosa, nombradas por Acuerdo del Consejo de Ministros, a propuesta de la persona titular del Ministerio que ostente la Presidencia de la Comisión. La propuesta deberá acompañarse de la memoria que acredite los méritos e idoneidad de las personas cuya designación se propone.</p>
+    <p class="parrafo_2">2. En la designación de los vocales de la Comisión se garantizará el principio de representación equilibrada entre mujeres y hombres.</p>
+    <p class="parrafo">3. En ningún caso se podrá nombrar como vocales representantes de las Iglesias, Confesiones y Comunidades religiosas o Federaciones de las mismas o como vocales expertos, de los previstos en la letra c) anterior, a quienes:</p>
+    <p class="parrafo_2">a) Hayan sido condenados por sentencia firme por delito doloso al tiempo de la designación.</p>
+    <p class="parrafo">b) Hayan sido inhabilitados para el ejercicio de empleo o cargo público por resolución judicial.</p>
+    <p class="parrafo">c) Ostenten la condición de alto cargo en cualquier administración pública o puestos de confianza al servicio de las mismas al tiempo de la designación.</p>
+    <p class="articulo">Artículo 9. Derechos de los Vocales.</p>
+    <p class="parrafo">Son derechos de los Vocales de la Comisión:</p>
+    <p class="parrafo_2">a) Recibir con antelación suficiente la convocatoria con el orden del día e información sobre los asuntos contenidos en el mismo.</p>
+    <p class="parrafo">b) Solicitar la reunión, con carácter extraordinario, del Pleno y la Comisión Permanente.</p>
+    <p class="parrafo">c) Participar en los debates de las sesiones, ejercer el derecho al voto y formular su voto particular, así como expresar el sentido de su voto y los motivos que lo justifiquen.</p>
+    <p class="parrafo">Los votos particulares deberán ser anunciados antes de que se levante la sesión y se formularán en el plazo de cinco días. Al voto anunciado podrán adherirse los Vocales que hayan disentido del parecer de la mayoría.</p>
+    <p class="parrafo">d) Presentar a la Presidencia, al Pleno o a la Comisión Permanente mociones y propuestas sobre cuestiones que correspondan a la competencia de la Comisión.</p>
+    <p class="parrafo">e) Obtener la información técnica precisa para cumplir las funciones asignadas.</p>
+    <p class="parrafo">f) Percibir las indemnizaciones que por razón del servicio correspondan, en concepto de asistencias por concurrir a las sesiones del Pleno, de la Comisión Permanente y de los Grupos de Trabajo, de conformidad con el artículo 28 del Real Decreto 462/2002, de 24 de mayo, sobre indemnizaciones por razón del servicio.</p>
+    <p class="articulo">Artículo 10. Deberes de los Vocales.</p>
+    <p class="parrafo">Son deberes de los Vocales de la Comisión:</p>
+    <p class="parrafo_2">a) Asistir a las reuniones convocadas por la Presidencia, salvo causa justificada, de la que se dará cuenta antes de dar lectura al acta de la sesión anterior.</p>
+    <p class="parrafo">b) Aceptar las ponencias y demás funciones que se le encomienden por la Presidencia, salvo causa justificada, y proceder diligentemente a su realización.</p>
+    <p class="parrafo">c) Observar las presentes normas y las instrucciones de la Presidencia para el buen orden de las deliberaciones.</p>
+    <p class="articulo">Artículo 11. Mandato de los Vocales.</p>
+    <p class="parrafo">El mandato de los Vocales será de cuatro años a partir de la fecha de publicación de sus respectivos nombramientos en el «Boletín Oficial del Estado». No obstante, continuarán desempeñando sus funciones hasta la toma de posesión de los nuevos miembros que hayan de sustituirlos. El mandato será renovable por períodos de igual duración.</p>
+    <p class="articulo">Artículo 12. Suplencias y vacancias de los Vocales.</p>
+    <p class="parrafo">1. En los supuestos de vacancia, ausencia o enfermedad, así como en los casos en que haya sido declarada su abstención o recusación, los Vocales de la Comisión representantes de la Administración General del Estado podrán ser sustituidos por los titulares de puestos de trabajo con nivel orgánico de Subdirector General o asimilado, nombrados como suplentes de aquellos en la misma forma, y en su caso en el mismo acto, que los vocales titulares.</p>
+    <p class="parrafo">2. Igualmente, y respecto de las mismas situaciones que las previstas en el apartado anterior, los Vocales representantes de las confesiones religiosas podrán ser sustituidos, según su régimen estatutario, por aquellas personas que hayan sido designadas como suplentes de los mismos.</p>
+    <p class="parrafo">3. Toda vacancia anticipada, que no se haya producido por expiración del mandato, será cubierta de conformidad con lo previsto en el artículo 8. La duración de las sustituciones quedará limitada al tiempo de mandato que reste al Vocal sustituido.</p>
+    <p class="articulo">Artículo 13. Cese de los Vocales.</p>
+    <p class="parrafo">1. El cese de los Vocales de la Comisión se producirá por alguna de las siguientes causas:</p>
+    <p class="parrafo_2">a) Por la expiración del plazo de su mandato, sin perjuicio de lo dispuesto en el apartado 2 de este artículo.</p>
+    <p class="parrafo">b) Por renuncia.</p>
+    <p class="parrafo">c) Por dejar de concurrir los requisitos que determinaron su nombramiento.</p>
+    <p class="parrafo">d) Por sobrevenir alguna causa de las previstas en el artículo 8.3.</p>
+    <p class="parrafo_2">2. Las confesiones religiosas podrán solicitar a la Presidencia de la Comisión, la sustitución del vocal o vocales que la representan, procediendo a un nuevo nombramiento en los términos previstos en el artículo 8.1.b).</p>
+    <p class="capitulo_num">CAPÍTULO III</p>
+    <p class="capitulo_tit">Organización y funcionamiento</p>
+    <p class="articulo">Artículo 14. Organización.</p>
+    <p class="parrafo">La Comisión actuará en Pleno y Comisión Permanente.</p>
+    <p class="articulo">Artículo 15. Pleno.</p>
+    <p class="parrafo">1. El Pleno estará compuesto por las personas titulares de la Presidencia, las Vicepresidencias y las vocalías de la Comisión.</p>
+    <p class="parrafo">2. Para asegurar el carácter paritario recogido en el artículo 8 de la Ley Orgánica 7/1980, de 5 de julio, cada uno de los tres grupos de vocales previstos en el artículo 8 dispondrá de una tercera parte de los votos, distribuidos de manera proporcional entre sus vocales.</p>
+    <p class="parrafo">3. El Pleno es el órgano competente para el desempeño de las funciones enumeradas en el artículo 3.</p>
+    <p class="parrafo">4. Deberán ser convocadas a las reuniones del Pleno las comunidades autónomas que tengan estatutariamente atribuidas competencias en materia de relaciones con las entidades religiosas o que en su estructura de gobierno atribuyan a un órgano funciones en materia religiosa, cuando se traten asuntos que les afecten. Cada una de ellas podrá designar un representante para asistir con voz, pero sin voto.</p>
+    <p class="parrafo">Cuando en razón de las materias incluidas en el orden del día la Presidencia lo considere oportuno, las comunidades autónomas no incluidas en el párrafo anterior, así como la Federación Española de Municipios y Provincias, podrán ser convocadas a las reuniones del Pleno y asistir a las mismas con voz, pero sin voto, mediante la designación de un representante.</p>
+    <p class="parrafo">5. Podrán ser convocadas a las reuniones del Pleno y asistirán a las mismas, con voz, pero sin voto, aquellas personas que, a juicio de la Presidencia o a propuesta de la mayoría del Pleno, puedan aportar información relevante sobre un asunto preciso.</p>
+    <p class="articulo">Artículo 16. Funcionamiento del Pleno.</p>
+    <p class="parrafo">1. El Pleno se reunirá dos veces al año en sesión ordinaria. En sesión extraordinaria, podrá reunirse cuantas veces lo considere necesario la Presidencia, por propia iniciativa o cuando así lo soliciten la mayoría de sus miembros. Las sesiones del Pleno podrán celebrase tanto de forma presencial como a distancia.</p>
+    <p class="parrafo">2. Las convocatorias del Pleno deberán hacerse con al menos quince días de antelación, expresándose en las mismas los asuntos a tratar, el lugar, la fecha y la hora de celebración. Cuando sea necesario convocar el Pleno por motivos de urgencia, el plazo de la convocatoria podrá reducirse a siete días.</p>
+    <p class="parrafo">3. La documentación que resulte precisa para el desarrollo adecuado de los asuntos a tratar por la Comisión será remitida por la Secretaría a los Vocales con al menos tres días de antelación.</p>
+    <p class="articulo">Artículo 17. Comisión Permanente.</p>
+    <p class="parrafo">1. La Comisión Permanente estará compuesta por:</p>
+    <p class="parrafo_2">a) La persona titular de la Vicepresidencia Segunda.</p>
+    <p class="parrafo">b) Diez vocales, designados por el Pleno, repartidos del modo siguiente:</p>
+    <p class="parrafo_2">1.º Tres representantes de la Administración General del Estado.</p>
+    <p class="parrafo">2.º Cinco representantes de las entidades religiosas, de los cuales al menos tres serán de confesiones religiosas con acuerdo con el Estado.</p>
+    <p class="parrafo">3.º Dos personas de reconocida competencia en la materia.</p>
+    <p class="parrafo_2">2. El voto en la Comisión Permanente se distribuirá de la misma manera establecida para el Pleno en el artículo 15.2.</p>
+    <p class="parrafo">3. Serán funciones de la Comisión Permanente:</p>
+    <p class="parrafo_2">a) Elevar al Pleno, con su parecer, los estudios e informes de los Grupos de Trabajo, así como las propuestas de acuerdos que considere necesarias.</p>
+    <p class="parrafo">b) Conocer de los asuntos que la Vicepresidencia Segunda someta a su consideración por su carácter urgente, sin perjuicio de informar posteriormente al Pleno.</p>
+    <p class="parrafo">c) Aquellas funciones que acuerde delegarle el Pleno.</p>
+    <p class="parrafo_2">4. Deberán ser convocadas a las reuniones de la Comisión Permanente las comunidades autónomas que tengan estatutariamente atribuidas competencias en materia de relaciones con las entidades religiosas o que en su estructura de gobierno atribuyan a un órgano funciones en materia religiosa, cuando se traten asuntos que les afecten. Cada una de ellas podrá designar un representante para asistir con voz, pero sin voto.</p>
+    <p class="parrafo">Cuando en razón de las materias incluidas en el orden del día la Vicepresidencia Segunda lo considere oportuno, las comunidades autónomas no incluidas en el párrafo anterior, así como la Federación Española de Municipios y Provincias, podrán ser convocadas a las reuniones de la Comisión Permanente y asistir a las mismas con voz, pero sin voto, mediante la designación de un representante.</p>
+    <p class="parrafo">5. Podrán ser convocadas a las reuniones de la Comisión Permanente, y asistirán a las mismas con voz, pero sin voto, aquellas personas que, a juicio de la Vicepresidencia Segunda o a propuesta de la mayoría de la Comisión Permanente, puedan aportar información relevante sobre un asunto preciso.</p>
+    <p class="articulo">Artículo 18. Funcionamiento de la Comisión Permanente.</p>
+    <p class="parrafo">1. La Comisión Permanente se reunirá cuantas veces lo considere necesario la Vicepresidencia Segunda, por propia iniciativa o cuando así lo soliciten la mayoría de sus miembros. Las sesiones de la Comisión Permanente podrán celebrase tanto de forma presencial como a distancia.</p>
+    <p class="parrafo">2. Las convocatorias de la Comisión Permanente deberán hacerse con al menos siete días de antelación, expresándose en las mismas los asuntos a tratar, el lugar, la fecha y la hora de celebración. Cuando sea necesario convocar la Comisión Permanente por motivos de urgencia, el plazo de la convocatoria podrá reducirse a dos días.</p>
+    <p class="parrafo">3. La documentación que resulte precisa para el desarrollo adecuado de los asuntos a tratar por la Comisión serán remitidos por la Secretaría a los Vocales con al menos dos días de antelación.</p>
+    <p class="articulo">Artículo 19. Quórum.</p>
+    <p class="parrafo">1. Para la válida constitución del Pleno, a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos, se requerirá la asistencia de la persona titular de la Presidencia y la Secretaría o, en su caso, de quienes las suplan, y de la mitad de los vocales de cada uno de los tercios. El mismo quórum será aplicable a la Comisión Permanente.</p>
+    <p class="parrafo">2. El Pleno y la Comisión Permanente deliberarán sobre los asuntos contenidos en el orden del día. Los acuerdos serán adoptados por mayoría de votos. En caso de empate, decidirá el voto de la Presidencia.</p>
+    <p class="articulo">Artículo 20. Grupos de Trabajo.</p>
+    <p class="parrafo">1. El Pleno de la Comisión, a propuesta de la persona que lo presida o a iniciativa de sus vocales, podrá acordar la constitución de grupos de trabajo especializados, de carácter temporal, cuando lo estime necesario para el desempeño de sus funciones.</p>
+    <p class="parrafo">2. La composición de los grupos de trabajo se ajustará a la materia objeto de estudio o informe. En el acuerdo de constitución, el Pleno determinará el número de miembros que lo integrarán y designará a la persona que ejercerá su presidencia. A las sesiones de los grupos de trabajo podrán asistir, con voz, pero sin voto, personas expertas o representantes de entidades religiosas relacionadas con la materia objeto de análisis, que serán designadas por la Presidencia.</p>
+    <p class="parrafo">3. En particular, podrá preverse la participación en los grupos de trabajo de las administraciones autonómicas y de la Federación Española de Municipios y Provincias cuando el objeto de estudio o informe afecte a materias de interés común.</p>
+    <p class="parrafo">4. Los informes o propuestas elaborados por los grupos de trabajo se elevarán a la Comisión Permanente, que podrá aprobarlos o devolverlos para nuevo estudio.</p>
+    <p class="parrafo">5. La Presidencia o cualquiera de las Vicepresidencias podrá calificar de urgente la creación de un grupo de trabajo especializado. En tal caso, su composición podrá ser acordada por la Comisión Permanente, y los informes o propuestas que elabore podrán elevarse directamente al Pleno de la Comisión.</p>
+    <p class="articulo">Disposición transitoria única. Régimen aplicable a los vocales actualmente en funciones.</p>
+    <p class="parrafo">Los vocales nombrados en virtud del Real Decreto 932/2013, de 29 de noviembre, por el que se regula la Comisión Asesora de Libertad Religiosa, continuarán en el ejercicio de sus funciones hasta la designación de la nueva Comisión conforme a lo previsto en este real decreto, salvo renuncia o cese conforme a la normativa vigente en el momento de su designación.</p>
+    <p class="articulo">Disposición derogatoria única. Derogación normativa.</p>
+    <p class="parrafo">Queda derogado el Real Decreto 932/2013, de 29 de noviembre, por el que se regula la Comisión Asesora de Libertad Religiosa.</p>
+    <p class="articulo">Disposición final primera. Gastos de organización y funcionamiento.</p>
+    <p class="parrafo">1. La organización y funcionamiento de la Comisión Asesora de Libertad Religiosa, incluida su Secretaría, será atendida con los medios personales, técnicos y presupuestarios asignados a la Dirección General de Libertad Religiosa.</p>
+    <p class="parrafo">2. Las medidas incluidas en este real decreto no podrán suponer incremento ni de dotaciones ni de retribuciones ni de otros gastos de personal.</p>
+    <p class="articulo">Disposición final segunda. Desarrollo normativo.</p>
+    <p class="parrafo">Se autoriza a la persona titular del Ministerio al que corresponda la Presidencia de la Comisión para dictar las disposiciones necesarias para el desarrollo de este real decreto.</p>
+    <p class="articulo">Disposición final tercera. Entrada en vigor.</p>
+    <p class="parrafo">El presente real decreto entrará en vigor el día siguiente al de su publicación en el «Boletín Oficial del Estado».</p>
+    <p class="parrafo_2">Dado el 25 de noviembre de 2026.</p>
+    <p class="firma_rey">FELIPE R.</p>
+    <p class="firma_ministro">El Ministro de la Presidencia, Justicia y Relaciones con las Cortes,</p>
+    <p class="firma_ministro">FÉLIX BOLAÑOS GARCÍA</p>
+  </texto>
+</documento>

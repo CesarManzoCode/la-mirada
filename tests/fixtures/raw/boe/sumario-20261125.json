@@ -1,0 +1,139 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20261125"
+   },
+   "diario": [
+    {
+     "numero": "293",
+     "sumario_diario": {
+      "identificador": "BOE-S-2026-293",
+      "url_pdf": {
+       "szBytes": "431782",
+       "szKBytes": "422",
+       "texto": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-S-2026-293.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "1",
+       "nombre": "I. Disposiciones generales",
+       "departamento": {
+        "codigo": "7723",
+        "nombre": "JEFATURA DEL ESTADO",
+        "texto": {
+         "epigrafe": [
+          {
+           "nombre": "Medidas urgentes",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-24700",
+             "control": "2026/18523",
+             "titulo": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+             "url_pdf": {
+              "szBytes": "332226",
+              "szKBytes": "324",
+              "pagina_inicial": "159883",
+              "pagina_final": "159904",
+              "texto": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24700.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24700",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24700"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      },
+      {
+       "codigo": "2A",
+       "nombre": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+       "departamento": [
+        {
+         "codigo": "7320",
+         "nombre": "MINISTERIO DEL INTERIOR",
+         "epigrafe": [
+          {
+           "nombre": "Destinos",
+           "item": {
+            "identificador": "BOE-A-2026-24704",
+            "control": "2026/18271",
+            "titulo": "Resolución de 16 de noviembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 7 de septiembre de 2026.",
+            "url_pdf": {
+             "szBytes": "231819",
+             "szKBytes": "226",
+             "pagina_inicial": "160154",
+             "pagina_final": "160155",
+             "texto": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24704.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24704",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24704"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "codigo": "T",
+       "nombre": "T.C. Sección del Tribunal Constitucional",
+       "departamento": {
+        "codigo": "1410",
+        "nombre": "TRIBUNAL CONSTITUCIONAL",
+        "texto": {
+         "epigrafe": [
+          {
+           "nombre": "Sentencias",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-24791",
+             "control": "2026/17998",
+             "titulo": "Sala Primera. Sentencia 68/2026, de 19 de octubre de 2026. Recurso de amparo 29-2021. Promovido por el Grupo Parlamentario Unidas Podemos Izquierda Unida Madrid en Pie en la Asamblea de Madrid y los siete diputados que lo integran, en relación con la decisión de aprobación por el presidente de la Cámara, en la sesión plenaria de 1 de octubre de 2020, del proyecto de Ley 1/2020 por el que se modificaba la Ley 9/2001, de 17 de julio, del suelo de la Comunidad de Madrid, para el impulso y reactivación de la actividad urbanística. Vulneración del derecho al ejercicio de las funciones representativas: STC 51/2026 [resolución fundada en una inadecuada interpretación de la legalidad parlamentaria que privó a los diputados de su derecho de enmienda (STC 22/2026)]. Voto particular.",
+             "url_pdf": {
+              "szBytes": "362706",
+              "szKBytes": "354",
+              "pagina_inicial": "160652",
+              "pagina_final": "160680",
+              "texto": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24791.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24791",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24791"
+            }
+           ]
+          },
+          {
+           "nombre": "Autos",
+           "item": [
+            {
+             "identificador": "BOE-A-2026-24795",
+             "control": "2026/17996",
+             "titulo": "Pleno. Auto 66/2026, de 20 de octubre de 2026. Recurso de inconstitucionalidad 4344-2026. Mantiene parcialmente la suspensión acordada en el recurso de inconstitucionalidad 4344-2026, interpuesto por el presidente del Gobierno en relación con la Ley del Parlamento de las Illes Balears 1/2026, de 24 de marzo, de derogación de la Ley 2/2018, de 13 de abril, de memoria y reconocimiento democráticos. Votos particulares.",
+             "url_pdf": {
+              "szBytes": "289406",
+              "szKBytes": "283",
+              "pagina_inicial": "160761",
+              "pagina_final": "160777",
+              "texto": "https://www.boe.es/boe/dias/2026/11/25/pdfs/BOE-A-2026-24795.pdf"
+             },
+             "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24795",
+             "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24795"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

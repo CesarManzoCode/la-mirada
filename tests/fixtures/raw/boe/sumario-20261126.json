@@ -1,0 +1,58 @@
+{
+ "status": {
+  "code": "200",
+  "text": "ok"
+ },
+ "data": {
+  "sumario": {
+   "metadatos": {
+    "publicacion": "BOE",
+    "fecha_publicacion": "20261126"
+   },
+   "diario": [
+    {
+     "numero": "294",
+     "sumario_diario": {
+      "identificador": "BOE-S-2026-294",
+      "url_pdf": {
+       "szBytes": "502196",
+       "szKBytes": "490",
+       "texto": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-S-2026-294.pdf"
+      }
+     },
+     "seccion": [
+      {
+       "codigo": "2A",
+       "nombre": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias",
+       "departamento": [
+        {
+         "codigo": "9586",
+         "nombre": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+         "epigrafe": [
+          {
+           "nombre": "Despacho",
+           "item": {
+            "identificador": "BOE-A-2026-24811",
+            "control": "2026/18605",
+            "titulo": "Real Decreto 1078/2026, de 25 de noviembre, por el que se dispone la suplencia en la Secretaría General de Movilidad Sostenible.",
+            "url_pdf": {
+             "szBytes": "191511",
+             "szKBytes": "187",
+             "pagina_inicial": "160916",
+             "pagina_final": "160916",
+             "texto": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24811.pdf"
+            },
+            "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24811",
+            "url_xml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24811"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
