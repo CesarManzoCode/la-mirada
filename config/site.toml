@@ -1,0 +1,36 @@
+[site]
+name = "La Mirada"
+base_url = "https://la-mirada.pages.dev"
+language = "es"
+timezone = "Europe/Madrid"
+contact_email = ""            # obligatorio, lo da César
+
+[owner]                       # identificación del titular (LSSI art. 10), lo da César
+name = ""
+tax_id = ""
+address = ""
+
+[adsense]
+publisher_id = ""             # pub-XXXXXXXXXXXXXXXX, lo da César
+
+[ai]
+provider = "groq"
+model = "openai/gpt-oss-120b"
+max_articles_per_day = 12
+max_tokens_per_day = 150000
+min_seconds_between_calls = 20
+
+[sources]
+placsp_max_pages = 3
+bdns_max_pages = 20
+bdns_max_detail = 60
+timeout_seconds = 300
+
+[deploy]
+provider = "cloudflare-pages"
+project_name = "la-mirada"
+production_branch = "main"
+
+[github]
+repository = ""               # owner/nombre, lo da César
+workflow = "daily.yml"
