@@ -50,7 +50,7 @@ class PageParser(HTMLParser):
         # One dict per figure: {"images": [alt or None, ...], "caption": text}.
         self.figures = []
         self.links = []
-        # Attributes of every script inside head.
+        # Attributes of every external script (with src) inside head.
         self.head_scripts = []
         self.json_ld = []
         self._in_head = False
@@ -89,7 +89,7 @@ class PageParser(HTMLParser):
         elif tag == "a" and "href" in a:
             self.links.append(a["href"])
         elif tag == "script":
-            if self._in_head:
+            if self._in_head and "src" in a:
                 self.head_scripts.append(a)
             if a.get("type", "").lower() == "application/ld+json":
                 self._json = []

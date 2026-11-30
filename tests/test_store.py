@@ -25,7 +25,11 @@ def sample_record():
         "ambito": "local",
         "tema": "contratos",
         "title": "Adjudicación del servicio de limpieza viaria en Móstoles (Año 2027)",
-        "facts": {"importe": 182059.39, "importe_texto": "182.059,39 euros"},
+        "facts": {
+            "organismo": "Ayuntamiento de Móstoles",
+            "importe": 182059.39,
+            "importe_texto": "182.059,39 euros",
+        },
         "text": "",
     }
 
