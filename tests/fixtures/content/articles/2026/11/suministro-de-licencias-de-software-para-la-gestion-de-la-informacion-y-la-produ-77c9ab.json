@@ -1,0 +1,57 @@
+{
+  "ambito": "nacional",
+  "body": [
+    "La Subdirección General de Tecnologías de la Información y las Comunicaciones ha adjudicado a Telefónica Soluciones de Informática y Comunicaciones de España S.A.U. el suministro de licencias de software para la gestión de la información y la productividad de usuario, según consta en la Plataforma de Contratación del Sector Público. La adjudicación tiene fecha de 24 de noviembre de 2026 y el expediente figura con el número 202600000194.",
+    "El importe adjudicado es de 1.845.334,67 euros sin impuestos y de 2.232.854,95 euros con impuestos incluidos. El presupuesto de licitación sin impuestos era de 1.982.880 euros, de modo que la adjudicación queda por debajo de esa cantidad.",
+    "Al procedimiento se presentaron 7 ofertas, según los datos publicados. Se trata de un contrato de suministros cuyo lugar de ejecución es Madrid, y el expediente se encuentra en estado resuelto.",
+    "La empresa adjudicataria consta con el número de identificación fiscal A78053147. La descripción del objeto del contrato incluye la referencia 26/601, y la ficha oficial de la licitación, con todos los datos del expediente, está enlazada al pie de esta información."
+  ],
+  "created_at": "2026-11-29T09:20:00+01:00",
+  "date_modified": "2026-11-29T09:34:00+01:00",
+  "date_published": "2026-11-29T09:34:00+01:00",
+  "facts": {
+    "adjudicatario": "TELEFONICA SOLUCIONES DE INFORMATICA Y COMUNICACIONES DE ESPAÑA S.A.U.",
+    "adjudicatario_nif": "A78053147",
+    "estado": "RES",
+    "expediente": "202600000194",
+    "fecha_actualizacion": "2026-11-30T16:44:50.693+01:00",
+    "fecha_adjudicacion": "2026-11-24",
+    "importe_adjudicado_con_iva": 2232854.95,
+    "importe_adjudicado_con_iva_texto": "2.232.854,95 euros",
+    "importe_adjudicado_sin_iva": 1845334.67,
+    "importe_adjudicado_sin_iva_texto": "1.845.334,67 euros",
+    "lugar": "Madrid",
+    "objeto": "Suministro de licencias de software para la gestión de la información y la productividad de usuario 26/601",
+    "ofertas_recibidas": 7,
+    "organismo": "Subdirección General de Tecnologías de la Información y las Comunicaciones",
+    "organismo_nif": "S2800568D",
+    "presupuesto_sin_iva": 1982880,
+    "presupuesto_sin_iva_texto": "1.982.880 euros",
+    "procedimiento_codigo": "2",
+    "resultado_codigo": "8",
+    "tipo_contrato": "Suministros",
+    "tipo_contrato_codigo": "1",
+    "tipo_poder_adjudicador_codigo": "1"
+  },
+  "fecha_documento": "2026-11-24",
+  "fingerprint": "a2d865ebeb12e1b62ebb92d6ad0a79298f91a981e7f3a83587804a8a92b553e0",
+  "headline": "Telefónica Soluciones logra un contrato de licencias de software por 1.845.334,67 euros",
+  "key": "placsp:21026829",
+  "rejection": null,
+  "slug": "suministro-de-licencias-de-software-para-la-gestion-de-la-informacion-y-la-produ-77c9ab",
+  "source": "placsp",
+  "source_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xls%2BeVaC6ya9Hd5zqvq9cg%3D%3D",
+  "source_urls": [
+    "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xls%2BeVaC6ya9Hd5zqvq9cg%3D%3D"
+  ],
+  "status": "published",
+  "subheadline": "La adjudicación, fechada el 24 de noviembre de 2026, asciende a 2.232.854,95 euros con impuestos y se resolvió entre 7 ofertas.",
+  "tema": "contratos",
+  "text": "",
+  "writer": {
+    "attempts": 1,
+    "model": "manual-fixture",
+    "prompt_version": "w1",
+    "usage": {}
+  }
+}

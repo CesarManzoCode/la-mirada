@@ -1,0 +1,57 @@
+{
+  "ambito": "autonomico",
+  "body": [
+    "La Consejería de Infraestructuras y Desarrollo Territorial de la Región de Murcia ha adjudicado a Pavimentos Asfálticos Lario, S.L. un contrato por emergencia para ejecutar las obras de reparación del firme en la carretera RM-711, entre los puntos kilométricos 15+600 y 48+500, según la Plataforma de Contratación del Sector Público.",
+    "La adjudicación está fechada el 19 de octubre de 2026. El importe adjudicado asciende a 854.144,15 euros sin impuestos, la misma cantidad que figuraba como presupuesto de licitación sin impuestos, y a 1.033.514,42 euros con impuestos incluidos.",
+    "Según los datos del expediente, que tiene el número 14032/2026, al procedimiento se presentó 1 oferta. El contrato es de obras y el lugar de ejecución que consta en la ficha es Murcia.",
+    "La empresa adjudicataria figura con el número de identificación fiscal B30115372. El expediente aparece en estado adjudicado en la ficha oficial de la licitación, que está enlazada al pie de esta información junto con el resto de datos publicados por el órgano de contratación."
+  ],
+  "created_at": "2026-11-26T09:20:00+01:00",
+  "date_modified": "2026-11-26T09:31:00+01:00",
+  "date_published": "2026-11-26T09:31:00+01:00",
+  "facts": {
+    "adjudicatario": "PAVIMENTOS ASFALTICOS LARIO, S.L.",
+    "adjudicatario_nif": "B30115372",
+    "estado": "ADJ",
+    "expediente": "14032/2026",
+    "fecha_actualizacion": "2026-11-30T18:04:23.159+01:00",
+    "fecha_adjudicacion": "2026-10-19",
+    "importe_adjudicado_con_iva": 1033514.42,
+    "importe_adjudicado_con_iva_texto": "1.033.514,42 euros",
+    "importe_adjudicado_sin_iva": 854144.15,
+    "importe_adjudicado_sin_iva_texto": "854.144,15 euros",
+    "lugar": "Murcia",
+    "objeto": "Contrato por emergencia para ejecución de las obras de reparación del firme en la carretera RM-711, PP.KK. 15+600 al 48+500",
+    "ofertas_recibidas": 1,
+    "organismo": "Consejería de Infraestructuras y Desarrollo Territorial de la Región de Murcia",
+    "organismo_nif": "S3011001I",
+    "presupuesto_sin_iva": 854144.15,
+    "presupuesto_sin_iva_texto": "854.144,15 euros",
+    "procedimiento_codigo": "3",
+    "resultado_codigo": "8",
+    "tipo_contrato": "Obras",
+    "tipo_contrato_codigo": "3",
+    "tipo_poder_adjudicador_codigo": "2"
+  },
+  "fecha_documento": "2026-10-19",
+  "fingerprint": "b041b5bff8bc6820657fdc34be5e1e399988b3d0e3b329a618f22862cfcadf77",
+  "headline": "La Región de Murcia adjudica por 854.144,15 euros la reparación por emergencia del firme de la RM-711",
+  "key": "placsp:21026807",
+  "rejection": null,
+  "slug": "contrato-por-emergencia-para-ejecucion-de-las-obras-de-reparacion-del-firme-en-l-0ad360",
+  "source": "placsp",
+  "source_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hSgBF6LclCktm4eBPtV6eQ%3D%3D",
+  "source_urls": [
+    "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hSgBF6LclCktm4eBPtV6eQ%3D%3D"
+  ],
+  "status": "published",
+  "subheadline": "Pavimentos Asfálticos Lario, S.L. ejecutará las obras en la carretera por un importe de 1.033.514,42 euros con impuestos.",
+  "tema": "contratos",
+  "text": "",
+  "writer": {
+    "attempts": 1,
+    "model": "manual-fixture",
+    "prompt_version": "w1",
+    "usage": {}
+  }
+}

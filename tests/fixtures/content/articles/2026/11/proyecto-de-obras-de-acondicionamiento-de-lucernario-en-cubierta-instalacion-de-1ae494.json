@@ -1,0 +1,57 @@
+{
+  "ambito": "local",
+  "body": [
+    "El Área de Gobierno de Vicealcaldía, Portavoz, Seguridad y Emergencias del Ayuntamiento de Madrid ha adjudicado a Eiffage Energía, S.L.U. el proyecto de obras de acondicionamiento de lucernario en cubierta, instalación de pasarelas, sustitución de enfriadora e instalación de un nuevo ascensor en el CIFSE, situado en la calle Sepúlveda nº 153, en el distrito de Latina.",
+    "La adjudicación tiene fecha de 27 de noviembre de 2026. El importe adjudicado es de 329.272,46 euros sin impuestos, igual al presupuesto de licitación sin impuestos, y de 398.419,67 euros con impuestos incluidos.",
+    "Al procedimiento se presentó 1 oferta, según los datos publicados en la Plataforma de Contratación del Sector Público. El expediente, con la referencia 511202409977 CB01, figura en estado resuelto.",
+    "El contrato es de obras y su lugar de ejecución es Madrid. La empresa adjudicataria consta con el número de identificación fiscal B02272490, y el órgano de contratación, con el P2807900B. La ficha oficial de la licitación está enlazada al pie de esta información."
+  ],
+  "created_at": "2026-11-29T09:20:00+01:00",
+  "date_modified": "2026-11-29T09:37:00+01:00",
+  "date_published": "2026-11-29T09:37:00+01:00",
+  "facts": {
+    "adjudicatario": "EIFFAGE ENERGÍA, S.L.U.",
+    "adjudicatario_nif": "B02272490",
+    "estado": "RES",
+    "expediente": "511202409977 CB01",
+    "fecha_actualizacion": "2026-11-30T16:03:11.581+01:00",
+    "fecha_adjudicacion": "2026-11-27",
+    "importe_adjudicado_con_iva": 398419.67,
+    "importe_adjudicado_con_iva_texto": "398.419,67 euros",
+    "importe_adjudicado_sin_iva": 329272.46,
+    "importe_adjudicado_sin_iva_texto": "329.272,46 euros",
+    "lugar": "Madrid",
+    "objeto": "Proyecto de obras de acondicionamiento de lucernario en cubierta, instalación de pasarelas, sustitución de enfriadora e instalación de un nuevo ascensor en el CIFSE, Calle Sepúlveda nº 153, Distrito de Latina",
+    "ofertas_recibidas": 1,
+    "organismo": "Área de Gobierno de Vicealcaldía, Portavoz, Seguridad y Emergencias del Ayuntamiento de Madrid",
+    "organismo_nif": "P2807900B",
+    "presupuesto_sin_iva": 329272.46,
+    "presupuesto_sin_iva_texto": "329.272,46 euros",
+    "procedimiento_codigo": "1",
+    "resultado_codigo": "8",
+    "tipo_contrato": "Obras",
+    "tipo_contrato_codigo": "3",
+    "tipo_poder_adjudicador_codigo": "3"
+  },
+  "fecha_documento": "2026-11-27",
+  "fingerprint": "f1c809cbcbe3d40bafcdf6596ea83a5698e5d0036f37e3e85869d272ab77d93a",
+  "headline": "El Ayuntamiento de Madrid adjudica por 329.272,46 euros obras en el CIFSE de la calle Sepúlveda",
+  "key": "placsp:21026841",
+  "rejection": null,
+  "slug": "proyecto-de-obras-de-acondicionamiento-de-lucernario-en-cubierta-instalacion-de-1ae494",
+  "source": "placsp",
+  "source_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BJnfO%2Bn80decTfjQf3USOg%3D%3D",
+  "source_urls": [
+    "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BJnfO%2Bn80decTfjQf3USOg%3D%3D"
+  ],
+  "status": "published",
+  "subheadline": "Eiffage Energía, S.L.U. acondicionará el lucernario, instalará pasarelas, sustituirá la enfriadora y colocará un nuevo ascensor.",
+  "tema": "contratos",
+  "text": "",
+  "writer": {
+    "attempts": 1,
+    "model": "manual-fixture",
+    "prompt_version": "w1",
+    "usage": {}
+  }
+}

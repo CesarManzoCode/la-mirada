@@ -1,0 +1,44 @@
+{
+  "ambito": "nacional",
+  "body": [],
+  "created_at": "2026-11-29T09:20:00+01:00",
+  "date_modified": null,
+  "date_published": null,
+  "facts": {
+    "departamento": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+    "diario_numero": 294,
+    "epigrafe": "Despacho",
+    "fecha_disposicion": "2026-11-25",
+    "fecha_publicacion": "2026-11-26",
+    "identificador": "BOE-A-2026-24811",
+    "numero_oficial": "1078/2026",
+    "origen_legislativo": "Estatal",
+    "pagina_final": 160916,
+    "pagina_inicial": 160916,
+    "rango": "Real Decreto",
+    "seccion": "2A",
+    "titulo": "Real Decreto 1078/2026, de 25 de noviembre, por el que se dispone la suplencia en la Secretaría General de Movilidad Sostenible.",
+    "url_pdf": "https://www.boe.es/boe/dias/2026/11/26/pdfs/BOE-A-2026-24811.pdf"
+  },
+  "fecha_documento": "2026-11-26",
+  "fingerprint": "f29567b24fab46a17cde7db5ca4d574fa160e752d0fb0bfac8767a1d7c13be94",
+  "headline": "",
+  "key": "boe:BOE-A-2026-24811",
+  "rejection": null,
+  "slug": "real-decreto-1078-2026-de-25-de-noviembre-por-el-que-se-dispone-la-suplencia-en-5eae3d",
+  "source": "boe",
+  "source_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24811",
+  "source_urls": [
+    "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24811"
+  ],
+  "status": "pending",
+  "subheadline": "",
+  "tema": "politica",
+  "text": "Habida cuenta de que, como consecuencia de la aprobación del Real Decreto 713/2026, de 1 de septiembre, la Secretaría General de Movilidad Sostenible se encuentra vacante, en aplicación de lo dispuesto en el artículo 13.3.b) de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, a propuesta del Ministro de Transportes y Movilidad Sostenible, por suplencia, el Vicepresidente Primero del Gobierno y Ministro de Economía, Comercio y Empresa, en virtud del Real Decreto 975/2026, de 4 de noviembre, y previa deliberación del Consejo de Ministros en su reunión del día 24 de noviembre de 2026,\nVengo en disponer que la persona titular de la Secretaría General de Transporte Terrestre asuma la suplencia de la Secretaría General de Movilidad Sostenible durante la vacante de dicho órgano.\nDado el 25 de noviembre de 2026.\nFELIPE R.\nEl Ministro de Transportes y Movilidad Sostenible,por suplencia (Real Decreto 975/2026, de 4 de noviembre),el Vicepresidente Primero del Gobierno y Ministro de Economía, Comercio y Empresa,\nCARLOS CUERPO CABALLERO",
+  "writer": {
+    "attempts": 0,
+    "model": "",
+    "prompt_version": "",
+    "usage": {}
+  }
+}

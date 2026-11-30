@@ -1,0 +1,48 @@
+{
+  "ambito": "autonomico",
+  "body": [
+    "La Consejería de Ciencia, Empresas, Formación y Empleo, del Principado de Asturias, ha concedido una subvención nominativa de 1.011.650 euros a la Universidad de Oviedo, según figura en la Base de Datos Nacional de Subvenciones. La concesión tiene fecha de 27 de noviembre de 2026.",
+    "La ayuda tiene como objeto financiar los gastos de capital derivados de la cofinanciación nacional de las actuaciones de equipamiento financiadas a la Universidad de Oviedo en la convocatoria 2024, según la descripción que acompaña a la concesión en el registro.",
+    "El instrumento empleado es la subvención y entrega dineraria sin contraprestación. La concesión está registrada con el código SB160233736 y está vinculada a la convocatoria número 944528.",
+    "La entidad beneficiaria, la Universidad de Oviedo, figura con el número de identificación fiscal Q3318001I y tiene la condición de persona jurídica. La ficha oficial de la convocatoria, con el detalle de la ayuda y del órgano que la concede, está enlazada al pie de esta información."
+  ],
+  "created_at": "2026-11-28T09:20:00+01:00",
+  "date_modified": "2026-11-28T09:32:00+01:00",
+  "date_published": "2026-11-28T09:32:00+01:00",
+  "facts": {
+    "beneficiario": "UNIVERSIDAD DE OVIEDO",
+    "beneficiario_nif": "Q3318001I",
+    "beneficiario_persona_juridica": true,
+    "codigo_concesion": "SB160233736",
+    "convocatoria": "Subvención nominativa a la Universidad de Oviedo para financiar los gastos de capital derivados de la cofinanciación nacional de las actuaciones de equipamiento financiadas a la Universidad de Oviedo en la convocatoria 2024",
+    "fecha_concesion": "2026-11-27",
+    "importe": 1011650,
+    "importe_texto": "1.011.650 euros",
+    "instrumento": "SUBVENCIÓN y ENTREGA DINERARIA SIN CONTRAPRESTACIÓN",
+    "nivel1": "AUTONOMICA",
+    "nivel2": "PRINCIPADO DE ASTURIAS",
+    "nivel3": "CONSEJERÍA DE CIENCIA, EMPRESAS, FORMACIÓN Y EMPLEO",
+    "numero_convocatoria": "944528"
+  },
+  "fecha_documento": "2026-11-27",
+  "fingerprint": "423cb865a5d081e2f0c77b774ccfc03e48b35ec824cd74cfe518616ee6e54703",
+  "headline": "El Principado de Asturias concede 1.011.650 euros a la Universidad de Oviedo para equipamiento",
+  "key": "bdns:conc:SB160233736",
+  "rejection": null,
+  "slug": "subvencion-nominativa-a-la-universidad-de-oviedo-para-financiar-los-gastos-de-ca-644e3b",
+  "source": "bdns",
+  "source_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944528",
+  "source_urls": [
+    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/944528"
+  ],
+  "status": "published",
+  "subheadline": "La subvención nominativa, concedida el 27 de noviembre de 2026, financia gastos de capital de actuaciones de la convocatoria 2024.",
+  "tema": "subvenciones",
+  "text": "",
+  "writer": {
+    "attempts": 1,
+    "model": "manual-fixture",
+    "prompt_version": "w1",
+    "usage": {}
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ambito": "autonomico",
+  "body": [
+    "La Consejería de Familia, Juventud y Asuntos Sociales, de la Comunidad de Madrid, ha registrado una convocatoria de ayudas económicas de pago único por nacimiento o adopción múltiple correspondiente a 2027, con un presupuesto total de 1.000.000 euros, según la Base de Datos Nacional de Subvenciones.",
+    "La convocatoria se recibió en la base de datos el 27 de noviembre de 2026 y el plazo de solicitud comienza el 1 de enero de 2027. Se trata de una concesión directa de carácter instrumental, según el tipo de convocatoria que consta en el registro.",
+    "Las ayudas se dirigen a personas físicas que no desarrollan actividad económica. La finalidad que figura en la convocatoria es la de servicios sociales y promoción social.",
+    "Las bases reguladoras indicadas en el registro son las normas de concesión directa de ayudas económicas por parto o adopción múltiple. La convocatoria tiene el número 945387 y su ficha oficial, con el resto de datos publicados por el órgano convocante, está enlazada al pie de esta información."
+  ],
+  "created_at": "2026-11-28T09:20:00+01:00",
+  "date_modified": "2026-11-28T09:36:00+01:00",
+  "date_published": "2026-11-28T09:36:00+01:00",
+  "facts": {
+    "bases_reguladoras": "NNRR CONCESIÓN DIRECTA AYUDAS ECONÓMICAS PARTO-ADOPCIÓN MÚLTIPLE",
+    "descripcion": "AYUDAS ECONÓMICAS DE PAGO ÚNICO POR NACIMIENTO O ADOPCIÓN MÚLTIPLE (2027)",
+    "fecha_inicio_solicitud": "2027-01-01",
+    "fecha_recepcion": "2026-11-27",
+    "finalidad": "Servicios Sociales y Promoción Social",
+    "nivel1": "AUTONOMICA",
+    "nivel2": "COMUNIDAD DE MADRID",
+    "nivel3": "CONSEJERÍA DE FAMILIA, JUVENTUD Y ASUNTOS SOCIALES",
+    "numero_convocatoria": "945387",
+    "presupuesto_total": 1000000,
+    "presupuesto_total_texto": "1.000.000 euros",
+    "tipo_convocatoria": "Concesión directa - instrumental",
+    "tipos_beneficiarios": "PERSONAS FÍSICAS QUE NO DESARROLLAN ACTIVIDAD ECONÓMICA"
+  },
+  "fecha_documento": "2026-11-27",
+  "fingerprint": "67cd66564c643094d9484c27134787c60c62457a74561c5eac1e39a4b4347e74",
+  "headline": "La Comunidad de Madrid convoca 1.000.000 euros en ayudas por nacimiento o adopción múltiple",
+  "key": "bdns:conv:945387",
+  "rejection": null,
+  "slug": "ayudas-economicas-de-pago-unico-por-nacimiento-o-adopcion-multiple-2027-f83b5e",
+  "source": "bdns",
+  "source_url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945387",
+  "source_urls": [
+    "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/945387"
+  ],
+  "status": "published",
+  "subheadline": "Las ayudas económicas de pago único, correspondientes a 2027, admiten solicitudes desde el 1 de enero de 2027.",
+  "tema": "subvenciones",
+  "text": "",
+  "writer": {
+    "attempts": 1,
+    "model": "manual-fixture",
+    "prompt_version": "w1",
+    "usage": {}
+  }
+}
