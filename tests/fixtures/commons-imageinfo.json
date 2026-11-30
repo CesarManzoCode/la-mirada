@@ -1,0 +1,274 @@
+{
+ "batchcomplete": true,
+ "query": {
+  "pages": [
+   {
+    "pageid": 34607942,
+    "ns": 6,
+    "title": "File:Ouverture des Cortès, Madrid, a la fin du discours du Roi, les députés poussent le cri «Mort aux carlistes», de Vierge.jpg",
+    "index": 1,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "size": 1778956,
+      "width": 2584,
+      "height": 1824,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ouverture_des_Cort%C3%A8s%2C_Madrid%2C_a_la_fin_du_discours_du_Roi%2C_les_d%C3%A9put%C3%A9s_poussent_le_cri_%C2%ABMort_aux_carlistes%C2%BB%2C_de_Vierge.jpg/1280px-Ouverture_des_Cort%C3%A8s%2C_Madrid%2C_a_la_fin_du_discours_du_Roi%2C_les_d%C3%A9put%C3%A9s_poussent_le_cri_%C2%ABMort_aux_carlistes%C2%BB%2C_de_Vierge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1280,
+      "thumbheight": 904,
+      "responsiveUrls": {
+       "2": "https://upload.wikimedia.org/wikipedia/commons/3/32/Ouverture_des_Cort%C3%A8s%2C_Madrid%2C_a_la_fin_du_discours_du_Roi%2C_les_d%C3%A9put%C3%A9s_poussent_le_cri_%C2%ABMort_aux_carlistes%C2%BB%2C_de_Vierge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ouverture_des_Cort%C3%A8s%2C_Madrid%2C_a_la_fin_du_discours_du_Roi%2C_les_d%C3%A9put%C3%A9s_poussent_le_cri_%C2%ABMort_aux_carlistes%C2%BB%2C_de_Vierge.jpg/1280px-Ouverture_des_Cort%C3%A8s%2C_Madrid%2C_a_la_fin_du_discours_du_Roi%2C_les_d%C3%A9put%C3%A9s_poussent_le_cri_%C2%ABMort_aux_carlistes%C2%BB%2C_de_Vierge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "decoding": "async",
+       "loading": "lazy",
+       "width": 1280,
+       "height": 904,
+       "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/32/Ouverture_des_Cort%C3%A8s%2C_Madrid%2C_a_la_fin_du_discours_du_Roi%2C_les_d%C3%A9put%C3%A9s_poussent_le_cri_%C2%ABMort_aux_carlistes%C2%BB%2C_de_Vierge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Ouverture_des_Cort%C3%A8s%2C_Madrid%2C_a_la_fin_du_discours_du_Roi%2C_les_d%C3%A9put%C3%A9s_poussent_le_cri_%C2%ABMort_aux_carlistes%C2%BB%2C_de_Vierge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ouverture_des_Cort%C3%A8s,_Madrid,_a_la_fin_du_discours_du_Roi,_les_d%C3%A9put%C3%A9s_poussent_le_cri_%C2%ABMort_aux_carlistes%C2%BB,_de_Vierge.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34607942",
+      "extmetadata": {
+       "ImageDescription": {
+        "value": "<i>Madrid.— Ouverture des Cortès.— A la fin du discours du Roi, les députés poussent le cri: «Mort aux carlistes» — (Dessin de M. Vierge, d'après le croquis de M. Urrabieta)</i>, <i><a href=\"https://es.wikipedia.org/wiki/Le_Monde_Illustr%C3%A9\" class=\"extiw\" title=\"es:Le Monde Illustré\">Le Monde Illustré</a></i>.",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Vicente_Urrabieta\" class=\"extiw\" title=\"w:en:Vicente Urrabieta\"><span title=\"Spanish draughtsperson, illustrator, correspondent and lithographer\">Vicente Urrabieta</span></a></bdi> / <bdi><a href=\"https://www.wikidata.org/wiki/Q17479510\" class=\"extiw\" title=\"d:Q17479510\"><span title=\"Spanish draughtsperson\">Samuel Urrabieta</span></a></bdi> / <bdi><a href=\"https://en.wikipedia.org/wiki/en:Daniel_Vierge\" class=\"extiw\" title=\"w:en:Daniel Vierge\"><span title=\"Spanish-born French illustrator (1851–1904)\">Daniel Vierge</span></a></bdi>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "Public domain",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    ]
+   },
+   {
+    "pageid": 53944306,
+    "ns": 6,
+    "title": "File:Madrid - Senado de España 2.jpg",
+    "index": 3,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "size": 383492,
+      "width": 2045,
+      "height": 1413,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Madrid_-_Senado_de_Espa%C3%B1a_2.jpg/1280px-Madrid_-_Senado_de_Espa%C3%B1a_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1280,
+      "thumbheight": 884,
+      "responsiveUrls": {
+       "2": "https://upload.wikimedia.org/wikipedia/commons/4/42/Madrid_-_Senado_de_Espa%C3%B1a_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Madrid_-_Senado_de_Espa%C3%B1a_2.jpg/1280px-Madrid_-_Senado_de_Espa%C3%B1a_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "decoding": "async",
+       "loading": "lazy",
+       "width": 1280,
+       "height": 884,
+       "srcset": "https://upload.wikimedia.org/wikipedia/commons/4/42/Madrid_-_Senado_de_Espa%C3%B1a_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Madrid_-_Senado_de_Espa%C3%B1a_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Madrid_-_Senado_de_Espa%C3%B1a_2.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53944306",
+      "extmetadata": {
+       "ImageDescription": {
+        "value": "Madrid - Senado de España",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Zarateman\" title=\"User:Zarateman\">Zarateman</a>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    ]
+   },
+   {
+    "pageid": 53944308,
+    "ns": 6,
+    "title": "File:Madrid - Senado de España 3.jpg",
+    "index": 4,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "size": 473373,
+      "width": 1536,
+      "height": 2048,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Madrid_-_Senado_de_Espa%C3%B1a_3.jpg/1280px-Madrid_-_Senado_de_Espa%C3%B1a_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1280,
+      "thumbheight": 1707,
+      "responsiveUrls": {
+       "2": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Madrid_-_Senado_de_Espa%C3%B1a_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+      },
+      "thumbattribs": {
+       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Madrid_-_Senado_de_Espa%C3%B1a_3.jpg/1280px-Madrid_-_Senado_de_Espa%C3%B1a_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "decoding": "async",
+       "loading": "lazy",
+       "width": 1280,
+       "height": 1707,
+       "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Madrid_-_Senado_de_Espa%C3%B1a_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Madrid_-_Senado_de_Espa%C3%B1a_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Madrid_-_Senado_de_Espa%C3%B1a_3.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/53944308",
+      "extmetadata": {
+       "ImageDescription": {
+        "value": "Madrid - Senado de España",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Zarateman\" title=\"User:Zarateman\">Zarateman</a>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "AttributionRequired": {
+        "value": "false",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "commons-desc-page"
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    ]
+   },
+   {
+    "pageid": 98795299,
+    "ns": 6,
+    "title": "File:Madrid snowbound.jpg",
+    "index": 13,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "size": 15765436,
+      "width": 4438,
+      "height": 3524,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Madrid_snowbound.jpg/1280px-Madrid_snowbound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1280,
+      "thumbheight": 1016,
+      "responsiveUrls": {
+       "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Madrid_snowbound.jpg/3840px-Madrid_snowbound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Madrid_snowbound.jpg/1280px-Madrid_snowbound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "decoding": "async",
+       "loading": "lazy",
+       "width": 1280,
+       "height": 1016,
+       "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Madrid_snowbound.jpg/3840px-Madrid_snowbound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Madrid_snowbound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Madrid_snowbound.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/98795299",
+      "extmetadata": {
+       "ImageDescription": {
+        "value": "Captured by the Copernicus Sentinel-2 mission on 11 January 2021 at 12:14 CET, this image of Madrid in Spain appears to have been taken in black and white. In fact, it is a true-colour image – but the heaviest snowfall in 50 years has blanketed the region, turning the landscape white.\n<p>Storm Filomena hit Spain over the weekend, blanketing parts of the country in thick snow and leaving half of the country on red alert. Madrid, one of the worst affected areas, was brought to a standstill with the airport having to be closed, trains cancelled and roads blocked.\n</p><p>Although this satellite image was taken after the storm had passed, it is clear to see that much snow still remains, especially in the outskirts of the city. For example, some runways at the airport, which is visible in the top-right of the image, are still covered by snow. The unusual cold weather on the Iberian Peninsula is expected to last until later this week with temperatures forecasted to plunge to –12°C. The race is on to clear roads so that supplies of essential goods such as food supplies and Covid vaccines can be delivered.\n</p><p>Copernicus Sentinel-2 is a two-satellite mission. Each satellite carries a high-resolution camera that images Earth’s surface in 13 spectral bands. Together they cover all Earth’s land surfaces, large islands, inland and coastal waters every five days at the equator.\n</p>\nCredits: contains modified Copernicus Sentinel data (2021), processed by ESA, CC BY-SA 3.0 IGO",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "European Space Agency",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "Attribution",
+        "source": "commons-desc-page",
+        "hidden": ""
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    ]
+   },
+   {
+    "pageid": 176524608,
+    "ns": 6,
+    "title": "File:Palacio del Senado - Madrid - 20250920 002.jpg",
+    "index": 12,
+    "imagerepository": "local",
+    "imageinfo": [
+     {
+      "size": 10633710,
+      "width": 5882,
+      "height": 3921,
+      "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Palacio_del_Senado_-_Madrid_-_20250920_002.jpg/1280px-Palacio_del_Senado_-_Madrid_-_20250920_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "thumbwidth": 1280,
+      "thumbheight": 853,
+      "responsiveUrls": {
+       "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Palacio_del_Senado_-_Madrid_-_20250920_002.jpg/3840px-Palacio_del_Senado_-_Madrid_-_20250920_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      },
+      "thumbattribs": {
+       "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Palacio_del_Senado_-_Madrid_-_20250920_002.jpg/1280px-Palacio_del_Senado_-_Madrid_-_20250920_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+       "decoding": "async",
+       "loading": "lazy",
+       "width": 1280,
+       "height": 853,
+       "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Palacio_del_Senado_-_Madrid_-_20250920_002.jpg/3840px-Palacio_del_Senado_-_Madrid_-_20250920_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+      },
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Palacio_del_Senado_-_Madrid_-_20250920_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "descriptionurl": "https://commons.wikimedia.org/wiki/File:Palacio_del_Senado_-_Madrid_-_20250920_002.jpg",
+      "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/176524608",
+      "extmetadata": {
+       "ImageDescription": {
+        "value": "Palacio del Senado, en Madrid (España).",
+        "source": "commons-desc-page"
+       },
+       "Artist": {
+        "value": "<a href=\"//commons.wikimedia.org/wiki/User:Hameryko\" title=\"User:Hameryko\">Américo Toledano</a>",
+        "source": "commons-desc-page"
+       },
+       "LicenseShortName": {
+        "value": "CC BY-SA 4.0",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "AttributionRequired": {
+        "value": "true",
+        "source": "commons-desc-page",
+        "hidden": ""
+       },
+       "LicenseUrl": {
+        "value": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "commons-desc-page"
+       }
+      },
+      "mime": "image/jpeg"
+     }
+    ]
+   }
+  ]
+ }
+}
