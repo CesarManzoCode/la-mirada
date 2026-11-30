@@ -30,15 +30,17 @@ Todo corre en un flujo programado diario de GitHub Actions `[R17–R19]`. Coste 
 lamirada/            paquete
   __main__.py        CLI (argparse)
   config.py          carga config/site.toml
+  fmt.py             formato español de importes y fechas, hora de Europe/Madrid
   taxonomy.py        ámbitos, temas, secciones y sus slugs
   store.py           artículos en content/ (leer, escribir, slug, huella)
   sources/boe.py, sources/placsp.py, sources/bdns.py   descarga y parseo a Record
-  select.py          selección y deduplicación
+  select.py          clasificación, selección y deduplicación
+  ingest.py          comando `ingest`
   writer.py          cliente Groq, prompt de redacción, presupuesto de cuota
   fidelity.py        extracción y verificación de datos del texto
   images.py          catálogo de imágenes y créditos
   site/              build.py, templates.py, static/ (CSS, logo SVG)
-  verify/            un módulo por comando de verificación (§12)
+  verify/            un módulo por comando de verificación (§12) y common.py (lectura de páginas)
   pipeline.py        orquestación de `run`
 config/site.toml     configuración (§11)
 content/             artículos versionados (JSON), estado de ingesta
@@ -69,13 +71,14 @@ Makefile
  "source": "placsp", "source_url": "...", "source_urls": ["..."],
  "ambito": "local", "tema": "contratos", "fecha_documento": "2026-11-18",
  "facts": {}, "text": "", "fingerprint": "sha256 de facts+text",
+ "created_at": "2026-11-30T09:20:00+01:00",
  "date_published": "2026-11-30T09:31:00+01:00", "date_modified": "...",
  "headline": "", "subheadline": "", "body": ["párrafo", "..."],
- "image": "<id de assets/img/credits.json>",
  "writer": {"model": "", "prompt_version": "", "attempts": 0, "usage": {}},
  "rejection": null}
 ```
 
+- La ruta del archivo usa el año y mes de `created_at`. La imagen no se guarda: `build` la elige con `images.choose(tema, key)` (D13).
 - `slug`: `slugify(title)[:80]` + `-` + 6 primeros hex de `sha256(key)`. Se fija al crear el artículo y no cambia nunca.
 - `date_published` se fija al pasar a `published` la primera vez; `date_modified` cambia en cada reescritura. Ambas en ISO 8601 con desfase de `Europe/Madrid`.
 - `facts` y `text` son la instantánea con la que se redactó; la fidelidad se comprueba contra ellos.
@@ -103,13 +106,15 @@ Candidatos (diseño):
 | BDNS | Convocatoria con `presupuestoTotal` ≥ 500.000 € y `nivel1` en ESTADO, AUTONOMICA o LOCAL | `subvenciones` | ESTADO → nacional, AUTONOMICA → autonómico, LOCAL → local |
 | BDNS | Concesión con `importe` ≥ 100.000 € a persona jurídica (NIF que empieza por A, B, C, D, E, F, G, H, J, N, P, Q, R, S, U, V o W) | `subvenciones` | igual que arriba |
 
-§5.1 Ámbito BOE: departamento que contiene «COMUNIDAD AUTÓNOMA» o `origen_legislativo` Autonómico → autonómico; departamento «ADMINISTRACIÓN LOCAL» → local; resto → nacional.
+§5.1 Ámbito BOE, por el nombre del departamento en el sumario: contiene «COMUNIDAD AUTÓNOMA» → autonómico; contiene «ADMINISTRACIÓN LOCAL» → local; resto → nacional.
+
+Las fuentes producen Records con `ambito` y `tema = null`; `select.classify` asigna el tema con esta tabla. El XML de una disposición del BOE solo se descarga para los candidatos elegidos (`text` y metadatos extra). En `--from-files` se ingieren todos los archivos sin filtrar por fecha.
 
 Orden de elección cada día (diseño):
 1. Excluir candidatos cuya `key` ya tiene artículo (salvo actualización, §6).
 2. Primero, un candidato por cada sección (§8) que aún no tiene ningún artículo publicado, si existe.
 3. Después, por cuotas: PLACSP 5, BOE 4, BDNS 3; dentro de cada fuente, por importe descendente (BOE: por orden del sumario), alternando ámbitos. La cuota que no se usa pasa a las otras fuentes.
-4. Tope total: `ai.max_articles_per_day` (12) artículos `pending` nuevos por día.
+4. Tope total: `ai.max_articles_per_day` (12) artículos nuevos por día, contando los ya creados ese día (`created_at`).
 
 Arranque: si `content/articles/` no tiene artículos publicados, la ingesta mira BOE y BDNS de los últimos 7 días.
 
@@ -156,7 +161,7 @@ Todo dato no encontrado es un fallo. El verificador devuelve la lista `[(tipo, v
 - **Cabecera común**: logotipo SVG en línea «La Mirada», fecha del día, menú con las 9 secciones; pie con enlaces a las 6 páginas fijas.
 - **Portada**: noticia principal (la más reciente con imagen grande), bloque de últimas noticias, un bloque por cada sección con sus 4 últimos artículos (titular, subtítulo, imagen pequeña, sección y hora).
 - **Sección**: título, lista paginada (titular, subtítulo, imagen, fecha).
-- **Artículo**: antetítulo (tema · ámbito), un único `h1` con el titular, subtítulo, firma «Redacción automatizada de La Mirada» con enlace a `/metodologia/`, `<time datetime="ISO 8601">` de publicación y, si difiere, de actualización; `figure` con `img` (con `alt`, `width`, `height`, `srcset` 640/1200) y `figcaption` con el crédito; cuerpo; bloque «Ficha del documento» con los datos de `facts` en tabla; bloque «Fuente» con enlace al documento oficial (`source_url` y `source_urls`); aviso «Artículo elaborado automáticamente a partir de documentos públicos oficiales» con enlace a `/metodologia/`; hasta 4 relacionados de la misma sección; dos huecos de anuncio.
+- **Artículo**: antetítulo (tema · ámbito), un único `h1` con el titular, subtítulo, firma «Redacción automatizada de La Mirada» con enlace a `/metodologia/`, `<time datetime="ISO 8601">` de publicación y, si difiere, de actualización; `figure` con `img` (con `alt`, `width`, `height`, `srcset` 800/1200) y `figcaption` con el crédito; cuerpo; bloque «Ficha del documento» con los datos de `facts` en tabla; bloque «Fuente» con enlace al documento oficial (`source_url` y `source_urls`); aviso «Artículo elaborado automáticamente a partir de documentos públicos oficiales» con enlace a `/metodologia/`; hasta 4 relacionados de la misma sección; dos huecos de anuncio.
 - **Rendimiento**: sin JavaScript propio, sin fuentes web, CSS único en línea en el `head` (≤ 14 KB), imagen principal con `fetchpriority="high"` y el resto con `loading="lazy"`.
 - **Atribución de fuentes**: los artículos del BOE muestran «Basado en datos de la Agencia Estatal Boletín Oficial del Estado» con enlace a `https://www.boe.es`, y todos los artículos indican que el texto es una elaboración propia a partir del documento `[R02]`; los de PLACSP y BDNS citan la plataforma de origen con enlace.
 - **Accesibilidad**: `lang="es"`, contraste AA, enlace «Saltar al contenido», jerarquía de encabezados sin saltos.
@@ -234,7 +239,7 @@ Códigos: `0` correcto (imprime `OK`), `1` fallo (imprime la lista de fallos, un
 | `seo [--site DIR]` | `title`, `meta description`, canonical absoluto, Open Graph; JSON-LD `NewsArticle` con los 6 campos | — |
 | `sitemap [--site DIR]` | `sitemap.xml` válido, contiene todas las URLs de artículo, ninguna con `?` | — |
 | `lighthouse [--report-dir DIR]` | Construye a un directorio temporal con `base_url` = servidor local, sirve con `http.server`, corre Lighthouse móvil sobre `/` y el artículo más reciente; umbrales: rendimiento ≥ 0,90, accesibilidad ≥ 0,95, SEO ≥ 0,95 | no hay Chromium (`CHROME_PATH`, `chromium`, `google-chrome`) o `npx` |
-| `adsense [--site DIR]` | `/ads.txt` con la línea de §10, script en el `head` de todas las páginas y las 5 páginas legales y de contacto | `adsense.publisher_id` vacío |
+| `adsense [--site DIR]` | `/ads.txt` con la línea de §10, script en el `head` de todas las páginas y las 5 páginas legales y de contacto; con ID configurado, falla si `site.contact_email` u `[owner]` están vacíos | `adsense.publisher_id` vacío |
 | `ingest` | BOE del 27 nov 2026, primera página del feed PLACSP y BDNS (concesiones del 27/11/2026): cada uno da registros con identificador, organismo y fecha | no hay red (error de DNS o conexión, no un HTTP de error) |
 | `dedup` | Copia `content/` a un temporal, ingiere dos veces `tests/fixtures/raw/` y compara el número de artículos | — |
 | `fidelity` | Corre el verificador de §7 sobre todos los `published` | — |
@@ -309,7 +314,7 @@ Decisión: no se atribuyen partidos. Un partido solo aparece si su nombre está 
 Razón: no hay fuente verificada que vincule órganos con partidos `[R32]`; inventarlo sería dato sin respaldo.
 
 **D13. Imágenes.**
-Decisión: 2–3 fotos por tema de Wikimedia Commons, solo con licencia CC0, dominio público, CC BY o CC BY-SA, descargadas una vez por `scripts/fetch_images.py` con la API `imageinfo`/`extmetadata` a 640 y 1200 px y guardadas en `assets/img/` con `credits.json` (`id`, `tema`, `file`, `width`, `height`, `alt`, `author`, `license`, `license_url`, `source_url`). Crédito visible: «Foto: <autor> / Wikimedia Commons, <licencia>» con enlaces a la página del archivo y a la licencia. Cada artículo usa una imagen de su tema elegida por `sha256(key)`.
+Decisión: 2–3 fotos por tema de Wikimedia Commons, solo con licencia CC0, dominio público, CC BY o CC BY-SA, descargadas una vez por `scripts/fetch_images.py` con la API `imageinfo`/`extmetadata` a 800 y 1200 px y guardadas en `assets/img/` con `credits.json`, una lista de objetos con `id`, `tema`, `file` (1200 px, ruta relativa a la raíz del repositorio), `file_small` (800 px), `width`, `height` (del archivo de 1200 px), `alt`, `author` (texto plano), `license`, `license_url` y `source_url` (página del archivo en Commons). Crédito visible: «Foto: <autor> / Wikimedia Commons, <licencia>» con enlaces a la página del archivo y a la licencia. Cada artículo usa una imagen de su tema elegida por `sha256(key)`.
 Razón: la API devuelve licencia, autor y miniaturas `[R29]`; imágenes compartidas no consumen el límite de archivos y servirlas desde el propio dominio evita depender de terceros.
 
 **D14. Cobertura judicial sin CENDOJ.**

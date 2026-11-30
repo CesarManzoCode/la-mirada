@@ -12,7 +12,7 @@ El sitio es estático (Cloudflare Pages), el pipeline es Python 3.14 sin depende
 
 | Fase | Contenido | Estado |
 | --- | --- | --- |
-| K0 | Fundación: contrato, investigación, plan | Cerrada |
+| K0 | Fundación: contrato, investigación, plan | Hecha |
 | K1 | Producto completo verificable en local: ingesta, selección, redacción, fidelidad, imágenes, sitio, SEO, AdSense técnico, Lighthouse | Pendiente |
 | K2 | Operación autónoma: pipeline `run`, despliegue, flujo diario, comprobación de programación y coste | Pendiente |
 
