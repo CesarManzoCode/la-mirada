@@ -7,6 +7,7 @@ through html.escape before it reaches the page.
 import datetime
 import functools
 import json
+import re
 import urllib.parse
 from html import escape as e
 from pathlib import Path
@@ -24,6 +25,12 @@ HEADLINE_MAX = 110
 CC_BY_URL = "https://creativecommons.org/licenses/by/4.0/deed.es"
 NOTICE = "Artículo elaborado automáticamente a partir de documentos públicos oficiales"
 PENDING = "pendiente de configurar"
+SITEMAP_NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
+NEWS_NS = "http://www.google.com/schemas/sitemap-news/0.9"
+# AdSense publisher ID: «pub-» + 16 digits (§10).
+PUBLISHER_ID = re.compile(r"pub-[0-9]{16}")
+# Google's certification authority ID for ads.txt (§10).
+ADS_TXT_CERT = "f08c47fec0942fa0"
 
 FIXED_PAGES = [
     ("aviso-legal", "Aviso legal"),
@@ -697,7 +704,7 @@ def fixed_page(slug, label, config, image="", head_extra=""):
     return layout(page, body, config, head_extra)
 
 
-def not_found_page(config, head_extra=""):
+def not_found_page(config, image="", head_extra=""):
     name = config["site"]["name"]
     links = "".join(
         f'<li><a href="{section_path(slug)}">{e(label)}</a></li>'
@@ -713,5 +720,67 @@ def not_found_page(config, head_extra=""):
         "title": f"Página no encontrada | {name}",
         "description": f"La página buscada no existe en {name}.",
         "robots": "noindex, follow",
+        "image": image,
     }
     return layout(page, body, config, head_extra)
+
+
+# SEO and AdSense files (§10)
+
+
+def publisher_id(config):
+    """The configured AdSense publisher ID, or "" if it is empty or malformed."""
+    value = config["adsense"]["publisher_id"].strip()
+    return value if PUBLISHER_ID.fullmatch(value) else ""
+
+
+def adsense_script(pub_id):
+    return (
+        '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+        f'?client=ca-{e(pub_id)}" crossorigin="anonymous"></script>\n'
+    )
+
+
+def ads_txt(pub_id):
+    return f"google.com, {pub_id}, DIRECT, {ADS_TXT_CERT}\n"
+
+
+def sitemap_xml(entries, config):
+    """`entries`: (path, lastmod ISO) of every indexable URL."""
+    urls = "".join(
+        f"<url><loc>{e(absolute(config, path))}</loc><lastmod>{e(lastmod)}</lastmod></url>\n"
+        for path, lastmod in entries
+    )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<urlset xmlns="{SITEMAP_NS}">\n{urls}</urlset>\n'
+    )
+
+
+def news_sitemap_xml(articles, config):
+    """`articles`: the ones published in the last 2 days, newest first (≤ 1.000)."""
+    name = config["site"]["name"]
+    urls = "".join(
+        f"<url><loc>{e(absolute(config, article_path(a)))}</loc>"
+        "<news:news><news:publication>"
+        f"<news:name>{e(name)}</news:name><news:language>es</news:language>"
+        "</news:publication>"
+        f"<news:publication_date>{e(a['date_published'])}</news:publication_date>"
+        f"<news:title>{e(a['headline'])}</news:title>"
+        "</news:news></url>\n"
+        for a in articles
+    )
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        f'<urlset xmlns="{SITEMAP_NS}" xmlns:news="{NEWS_NS}">\n{urls}</urlset>\n'
+    )
+
+
+def robots_txt(config):
+    return (
+        "User-agent: *\n"
+        "Allow: /\n"
+        "\n"
+        f"Sitemap: {absolute(config, '/sitemap.xml')}\n"
+        f"Sitemap: {absolute(config, '/sitemap-news.xml')}\n"
+    )

@@ -23,7 +23,7 @@ h3{font-size:1.15rem}
 .menu a[aria-current]{color:#8a1c1c;border-bottom:2px solid #8a1c1c}
 main{padding:1.5rem 0 2rem}
 .kicker{display:block;margin:0 0 .3rem;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:#8a1c1c}
-.kicker a{color:#8a1c1c;text-decoration:none}
+.kicker a{display:inline-block;padding:.2rem 0;color:#8a1c1c;text-decoration:none}
 .meta{font-size:.82rem;color:#4d4d4d;margin:.3rem 0 0}
 .sub{color:#333;margin:.25rem 0 0}
 .card{margin:0}
@@ -35,7 +35,7 @@ main{padding:1.5rem 0 2rem}
 .lead .sub{font-size:1.1rem}
 .section-head{display:flex;justify-content:space-between;align-items:baseline;border-top:3px solid #1a1a1a;padding-top:.5rem;margin:2rem 0 1rem}
 .section-head h2{margin:0;font-size:1.3rem}
-.section-head a{font-size:.85rem}
+.section-head a{display:inline-block;padding:.3rem 0;font-size:.85rem}
 .grid{display:grid;gap:1.5rem;grid-template-columns:1fr}
 .grid .card{border-bottom:1px solid #e0e0e0;padding-bottom:1rem}
 .latest{list-style:none;margin:0;padding:0;display:grid;gap:0 1.5rem}
@@ -73,6 +73,7 @@ figcaption{font-size:.8rem;color:#4d4d4d;margin-top:.35rem}
 .empty{color:#4d4d4d}
 .site-footer{border-top:3px double #1a1a1a;padding:1.5rem 0 2rem;font-size:.88rem;color:#333}
 .site-footer ul{list-style:none;margin:0 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.25rem}
+.site-footer nav a{display:inline-block;padding:.3rem 0}
 .site-footer p{margin:.4rem 0}
 @media (min-width:640px){
 .grid{grid-template-columns:repeat(2,1fr)}

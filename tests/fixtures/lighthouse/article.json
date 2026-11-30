@@ -1,0 +1,8 @@
+{
+  "configSettings": {"formFactor": "mobile"},
+  "categories": {
+    "performance": {"id": "performance", "score": 0.91},
+    "accessibility": {"id": "accessibility", "score": 0.93},
+    "seo": {"id": "seo", "score": 0.96}
+  }
+}

@@ -7,13 +7,15 @@ import shutil
 from pathlib import Path
 
 from lamirada import config as config_mod
-from lamirada import images, store, taxonomy
+from lamirada import fmt, images, store, taxonomy
 from lamirada.site import templates
 
 ROOT = Path(__file__).resolve().parents[2]
 # Cloudflare Pages Free allows 20.000 files; build keeps a margin (§13, D09).
 MAX_FILES = 19000
 RELATED = 4
+NEWS_DAYS = 2
+NEWS_MAX = 1000
 
 
 class BuildError(Exception):
@@ -39,6 +41,27 @@ def related(article, articles):
     return picked[:RELATED]
 
 
+def _modified(article):
+    return datetime.datetime.fromisoformat(article.get("date_modified") or article["date_published"])
+
+
+def _lastmod(articles):
+    """Newest modification of `articles` (ISO), or the build time if there are none."""
+    if not articles:
+        return fmt.iso(fmt.now_madrid())
+    latest = max(articles, key=_modified)
+    return latest.get("date_modified") or latest["date_published"]
+
+
+def news(articles):
+    """Articles published in the last 2 days before the build, newest first (§10)."""
+    since = fmt.now_madrid() - datetime.timedelta(days=NEWS_DAYS)
+    recent = [
+        a for a in articles if datetime.datetime.fromisoformat(a["date_published"]) >= since
+    ]
+    return recent[:NEWS_MAX]
+
+
 def _index(path):
     """URL path -> file inside the output directory (each URL is an index.html)."""
     path = path.strip("/")
@@ -53,23 +76,38 @@ def build(content_dir, out_dir, config, base_url=None):
     credits = images.load_credits(ROOT)
     articles = published(store.load_articles(content_dir))
 
-    pages = {"index.html": templates.front_page(articles, credits, config)}
+    pub_id = templates.publisher_id(config)
+    head_extra = templates.adsense_script(pub_id) if pub_id else ""
+
+    pages = {"index.html": templates.front_page(articles, credits, config, head_extra)}
+    entries = [("/", _lastmod(articles))]
     for slug, label, kind in taxonomy.SECTIONS:
         items = [a for a in articles if a[kind] == slug]
         total = max(1, math.ceil(len(items) / templates.PER_PAGE))
         for n in range(1, total + 1):
             chunk = items[(n - 1) * templates.PER_PAGE : n * templates.PER_PAGE]
-            pages[_index(templates.section_path(slug, n))] = templates.section_page(
-                slug, label, chunk, n, total, credits, config
+            path = templates.section_path(slug, n)
+            pages[_index(path)] = templates.section_page(
+                slug, label, chunk, n, total, credits, config, head_extra
             )
-    for article in articles:
-        pages[_index(templates.article_path(article))] = templates.article_page(
-            article, related(article, articles), credits, config
-        )
+            entries.append((path, _lastmod(chunk or articles)))
     og_image = templates.og_image(articles[:1], credits, config)
     for slug, label in templates.FIXED_PAGES:
-        pages[_index(f"/{slug}/")] = templates.fixed_page(slug, label, config, og_image)
-    pages["404.html"] = templates.not_found_page(config)
+        pages[_index(f"/{slug}/")] = templates.fixed_page(slug, label, config, og_image, head_extra)
+        entries.append((f"/{slug}/", _lastmod(articles)))
+    for article in articles:
+        path = templates.article_path(article)
+        pages[_index(path)] = templates.article_page(
+            article, related(article, articles), credits, config, head_extra
+        )
+        entries.append((path, _lastmod([article])))
+    pages["404.html"] = templates.not_found_page(config, og_image, head_extra)
+
+    pages["sitemap.xml"] = templates.sitemap_xml(entries, config)
+    pages["sitemap-news.xml"] = templates.news_sitemap_xml(news(articles), config)
+    pages["robots.txt"] = templates.robots_txt(config)
+    if pub_id:
+        pages["ads.txt"] = templates.ads_txt(pub_id)
 
     used = set()
     for article in articles:
