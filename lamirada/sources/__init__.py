@@ -132,20 +132,22 @@ def _from_files(root):
     return records
 
 
-def collect(config, date, from_files=None, bootstrap=False, watermark=None):
+def collect(config, date, from_files=None, bootstrap=False, watermark=None, bdns_date=None):
     """(records, new PLACSP watermark).
 
-    `date` is the day to ingest; with `bootstrap`, BOE and BDNS cover the 7 days
-    ending on `date`. `watermark` is the last `updated` seen in PLACSP (ISO), or
+    `date` is the day to ingest (`bdns_date`, if given, for the BDNS); with
+    `bootstrap`, BOE and BDNS cover the 7 days ending on their day. `watermark` is the last `updated` seen in PLACSP (ISO), or
     None. With `from_files`, the §4 tree is read entirely and the watermark is
     returned unchanged.
     """
     if from_files is not None:
         return _dedupe(_from_files(Path(from_files))), watermark
-    first = date - datetime.timedelta(days=BOOTSTRAP_DAYS - 1) if bootstrap else date
-    records = _boe(config, first, date)
+    if bdns_date is None:
+        bdns_date = date
+    days = BOOTSTRAP_DAYS - 1 if bootstrap else 0
+    records = _boe(config, date - datetime.timedelta(days=days), date)
     placsp_records, new_watermark = _placsp(config, watermark)
     records += placsp_records
-    records += _bdns(config, first, date)
+    records += _bdns(config, bdns_date - datetime.timedelta(days=days), bdns_date)
     return _dedupe(records), new_watermark
 
