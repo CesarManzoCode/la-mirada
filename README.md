@@ -36,6 +36,30 @@ make check                       # compila y corre los tests
 python3 -m lamirada --help       # disponible desde K1
 ```
 
+## Operación
+
+`python3 -m lamirada run` ejecuta el flujo diario completo: ingesta → redacción → build → puerta → despliegue en Cloudflare Pages → commit del contenido. No guarda estado propio: todo lo que persiste está en `content/`.
+
+Necesita estas variables de entorno (sus valores nunca se guardan en el repositorio) y `npx` (Node.js) en el `PATH`:
+
+| Variable | Para qué |
+| --- | --- |
+| `GROQ_API_KEY` | Redacción con la IA (Groq) |
+| `CLOUDFLARE_API_TOKEN` | Despliegue con wrangler en Cloudflare Pages |
+| `CLOUDFLARE_ACCOUNT_ID` | Cuenta de Cloudflare del proyecto |
+
+Lanzamiento en local:
+
+```sh
+export GROQ_API_KEY=...
+export CLOUDFLARE_API_TOKEN=...
+export CLOUDFLARE_ACCOUNT_ID=...
+python3 -m lamirada run --deploy-branch prueba   # despliegue de vista previa, sin commit
+python3 -m lamirada run --commit                 # producción y commit + push de content/
+```
+
+Sin `--deploy-branch` se usa `deploy.production_branch` de `config/site.toml`. Si falta alguna variable o `npx`, sale con 77 sin tocar nada; con la puerta fallida no despliega. Con `--commit` versiona `content/` aunque la puerta falle, para no perder artículos ya redactados. Al final imprime una línea JSON con el resumen (`published_before`, `published_after`, `new`, `gate`, `deployed`, `committed`) y sale con 0 solo si la puerta pasó, el despliegue salió bien y hay al menos un artículo nuevo publicado.
+
 ## Licencia
 
 Código: MIT ([`LICENSE`](LICENSE)). Artículos publicados y contenido de `content/`: CC BY 4.0. Los datos de origen pertenecen a sus organismos y se reutilizan según sus condiciones (ver `vault/RESEARCH.md`).
