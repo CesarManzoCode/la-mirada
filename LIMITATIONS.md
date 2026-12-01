@@ -12,6 +12,10 @@ Fuente única de lo que La Mirada no demuestra o no garantiza. Ningún otro arch
 - **Cobertura.** Solo BOE, PLACSP y BDNS. Sin boletines autonómicos ni provinciales ni portales de transparencia. Tribunales: solo sentencias del Tribunal Constitucional publicadas en el BOE; el CENDOJ solo se enlaza.
 - **Selección por reglas fijas.** Importe y rango deciden qué se publica, no un criterio editorial.
 - **Calidad del español del modelo** no medida; se observará en los rechazos del verificador.
+- **Redactor sin probar contra la API real.** Hasta K1, ningún artículo lo escribió el modelo: los artículos de prueba se redactaron a mano y el verificador de fidelidad solo se comprobó sobre ellos y con un importe y un nombre inyectados.
+- **Contratos con varios lotes.** Solo se toma el primer lote con adjudicatario; el resto de lotes adjudicados no se describen.
+- **Procedimientos de contratación como código.** El tipo de procedimiento de PLACSP se muestra con su código, no con su nombre, porque la lista oficial de códigos no se pudo leer.
+- **Pocas imágenes.** 17 fotos para 6 temas (2 en Administración, 3 en el resto): los artículos de un mismo tema repiten foto.
 
 ## Servicios y cuotas
 
@@ -26,6 +30,7 @@ Fuente única de lo que La Mirada no demuestra o no garantiza. Ningún otro arch
 
 - **AdSense** puede rechazar el sitio; la aprobación es decisión de Google y no se puede comprobar con un comando.
 - **Rendimiento medido sin anuncios.** Lighthouse bloquea los scripts de Google; con anuncios reales el rendimiento será menor.
+- **Rendimiento medido en local.** Lighthouse se corrió sobre el sitio de prueba servido en la propia máquina, no sobre el sitio publicado, y las puntuaciones de K1 no quedaron registradas.
 - **Abuso de contenido a escala.** El volumen bajo, la ficha de datos, el enlace a la fuente y el aviso de automatización reducen el riesgo, no lo eliminan.
 - **Aspecto profesional** comparable a los grandes diarios: no auditado contra ellos; queda a revisión humana.
 - **Páginas legales** son plantillas con los datos del titular; no son asesoría jurídica.
