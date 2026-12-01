@@ -23,3 +23,10 @@ Cambios y decisiones del producto por versión.
 - El build genera `sitemap.xml`, `sitemap-news.xml` (artículos de los últimos 2 días) y `robots.txt`; con un ID de editor de AdSense válido, añade el código de AdSense en el `head` de todas las páginas y `ads.txt`.
 - Añadidos los comandos `verify sections`, `article`, `seo`, `sitemap`, `adsense` y `lighthouse`, que leen el sitio generado.
 - Ampliado el área táctil de los enlaces del pie, del antetítulo y de «Ver todo».
+
+### K2: operación autónoma
+
+- Añadido el flujo diario de GitHub Actions, que cada día a las 08:23 UTC ingiere, redacta, construye, pasa la puerta, despliega en Cloudflare Pages y versiona `content/`; también se puede lanzar a mano.
+- Añadido `verify schedule`, que comprueba que el flujo tiene un `cron` diario y que su última ejecución en GitHub es de las últimas 26 horas.
+- Añadido `verify cost`, que lista los servicios con su plan y falla si Cloudflare tiene una suscripción de pago, si el límite de Groq no es el del plan gratuito, si el repositorio es privado o si el alojamiento no admite uso comercial.
+- El README explica cómo dejar el flujo funcionando (repositorio, proyecto de Pages, token, secretos, configuración) y qué hacer si falla.
